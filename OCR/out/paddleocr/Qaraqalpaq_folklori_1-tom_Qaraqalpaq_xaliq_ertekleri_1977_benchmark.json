@@ -1,0 +1,13 @@
+{
+  "pdf": "D:\\BRB\\OCR\\books\\Qaraqalpaq folklori. 1-tom. Qaraqalpaq xaliq ertekleri (1977).pdf",
+  "book_id": "Qaraqalpaq_folklori_1-tom_Qaraqalpaq_xaliq_ertekleri_1977",
+  "dpi": 300,
+  "lang": "ru",
+  "pages": 20,
+  "render_s": 0.0773,
+  "ocr": {
+    "device": "cpu",
+    "init_s": 0.2728,
+    "ocr_s": 528.7785
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "book_id": "Qaraqalpaq_folklori_1-tom_Qaraqalpaq_xaliq_ertekleri_1977",
+  "source": {
+    "type": "pdf",
+    "path": "D:\\BRB\\OCR\\books\\Qaraqalpaq folklori. 1-tom. Qaraqalpaq xaliq ertekleri (1977).pdf"
+  },
+  "ocr": {
+    "engine": "paddleocr",
+    "lang": "ru",
+    "device": "gpu",
+    "profile": "safe",
+    "pdf_dpi": 200,
+    "keep_pdf_renders": false,
+    "created_at": "2026-04-13T11:47:41+00:00"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "source": {
+        "type": "pdf",
+        "page": 1
+      },
+      "text": "KaI AkAJEfAKC'tAH\nDacfacbt.\nнкис\nиSдATEUHDTI\nSkaiakauEIa kcta H?.\nHykyt.\nWww.ziyouz.com\nkutubxоnаs"
+    }
+  ],
+  "full_text": "KaI AkAJEfAKC'tAH\nDacfacbt.\nнкис\nиSдATEUHDTI\nSkaiakauEIa kcta H?.\nHykyt.\nWww.ziyouz.com\nkutubxоnаs"
+}

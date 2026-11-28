@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-04-13T11:47:41+00:00",
+  "input": "D:\\BRB\\OCR\\books\\Qaraqalpaq folklori. 1-tom. Qaraqalpaq xaliq ertekleri (1977).pdf",
+  "output": "D:\\BRB\\OCR\\out_book_gpu",
+  "books": [
+    "D:\\BRB\\OCR\\out_book_gpu\\Qaraqalpaq_folklori_1-tom_Qaraqalpaq_xaliq_ertekleri_1977.json"
+  ]
+}

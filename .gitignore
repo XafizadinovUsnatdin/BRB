@@ -53,3 +53,8 @@ logs/
 Thumbs.db
 .vscode/
 .idea/
+
+# OCR / Python wheels and caches
+*.whl
+_wheels/
+**/_wheels/
