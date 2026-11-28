@@ -1,0 +1,447 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customerName",
+          "sample_value": "RESPUBLIKA SHOSHILINCH TIBBIY YORDAM ILMIY MARKAZI",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~customer, path~customername, path~customer_name"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customerTin",
+          "sample_value": "200794313",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~customer"
+        }
+      ]
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "offerType",
+          "sample_value": "3",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~offer_type"
+        }
+      ]
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "lotNumber",
+          "sample_value": "ML1010859",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~lot, path~lotnumber, path~lot_number"
+        }
+      ]
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "productName",
+          "sample_value": "Tibbiy uskunalarni attestatsiyadan o‘tkazish xizmati",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~product, path~product_name, path~productname, path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "customerName",
+          "sample_value": "RESPUBLIKA SHOSHILINCH TIBBIY YORDAM ILMIY MARKAZI",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "producerName",
+          "sample_value": "\"X-RAY METROLOGY SERVIS\" MCHJ",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~name"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "beginDate",
+          "sample_value": "2026-06-12T17:06:02.827289",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~begin, date"
+        }
+      ]
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 22.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "dealTime",
+          "sample_value": "2026-06-17T17:35:22.711685",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~dealtime, path~deal_time, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "endDate",
+          "sample_value": "2026-06-16T17:06:02.827",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~enddate, date"
+        }
+      ]
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "contractNumber",
+          "sample_value": "MB1000582",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~contractnumber, path~contract_number, path~number, path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "contractAmount",
+          "sample_value": "16770000",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "lotNumber",
+          "sample_value": "ML1010859",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~number"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 20.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producerName",
+          "sample_value": "\"X-RAY METROLOGY SERVIS\" MCHJ",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~producer, path~producername"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producerTin",
+          "sample_value": "308556773",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~producer"
+        }
+      ]
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Yetqazib beruvchi STIR raqami",
+          "db_column": "provider_inn",
+          "field_path": "producerTin",
+          "sample_value": "308556773",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~producer_tin, path~producertin, path~producer.tin"
+        }
+      ]
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "amount",
+          "sample_value": "13",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~amount, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "contractAmount",
+          "sample_value": "16770000",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~amount, numeric"
+        }
+      ]
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "O'lchov birligi",
+          "db_column": "measure",
+          "field_path": "measure",
+          "sample_value": "dona",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~measure"
+        }
+      ]
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 22.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "contractAmount",
+          "sample_value": "16770000",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~contractamount, path~contract_amount, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "1290000.0",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~price, numeric"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "statusId",
+          "sample_value": "1",
+          "endpoint_url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+          "endpoint_method": "GET",
+          "row_path": "$.content",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?skip=0&take=10",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.content",
+          "row_count": 10,
+          "shape": "dict(amount, beginDate, contractAmount, contractNumber, customerName, customerTin, dealTime, endDate, enktCode, id, lotNumber, manufacturerCountry, measure, offerType, price, producerName, producerTin, productName, statusId, terminationReason)",
+          "sample_keys": [
+            "amount",
+            "beginDate",
+            "contractAmount",
+            "contractNumber",
+            "customerName",
+            "customerTin",
+            "dealTime",
+            "endDate",
+            "enktCode",
+            "id",
+            "lotNumber",
+            "manufacturerCountry",
+            "measure",
+            "offerType",
+            "price",
+            "producerName",
+            "producerTin",
+            "productName",
+            "statusId",
+            "terminationReason"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://stat-new.cooperation.uz/gateway/api-stat/References/GetRegions?skip=0&take=15",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.content",
+          "row_count": 14,
+          "shape": "dict(countryId, countryModel, id, name, positionNumber)",
+          "sample_keys": [
+            "countryId",
+            "countryModel",
+            "id",
+            "name",
+            "positionNumber"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://stat-new.cooperation.uz/gateway/api-stat/eshop-contracts?FilteringExpressions=ContractNumber%24%24345&FilteringExpressions=lotNumber%24%242345&FilteringExpressions=CustomerTin%24%243245&FilteringExpressions=ProducerTin%24%24345&FilteringExpressions=contractAmount%3E%3D234&FilteringExpressions=contractAmount%3C%3D234&FilteringExpressions=beginDate%3E%3D2026-06-11T00%3A00%3A00&FilteringExpressions=endDate%3C%3D2026-06-19T23%3A59%3A00&FilteringExpressions=customerRegionId%3D%3D35&FilteringExpressions=producerRegionId%3D%3D35&FilteringExpressions=productName%24%24non&skip=0&take=10",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, content, error, id, modelStateError, total)",
+          "sample_keys": [
+            "code",
+            "content",
+            "error",
+            "id",
+            "modelStateError",
+            "total"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://stat-new.cooperation.uz/all-deals?tab=eshop",
+  "final_url": "https://stat-new.cooperation.uz/all-deals?tab=eshop",
+  "title": "STAT-NEW.COOPERATION.UZ shartnomalarni monitoring qilish tizimi",
+  "network_entry_count": 30,
+  "request_failures": [],
+  "page_errors": [],
+  "error": null
+}

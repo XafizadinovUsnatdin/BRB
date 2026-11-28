@@ -1,0 +1,1238 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 7,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "propertyName",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+          "endpoint_method": "GET",
+          "row_path": "$.data.offerPropertyValues",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "propertyValueName",
+          "sample_value": "dona",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+          "endpoint_method": "GET",
+          "row_path": "$.data.offerPropertyValues",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "regionName",
+          "sample_value": "ANDIJON VILOYATI",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+          "endpoint_method": "GET",
+          "row_path": "$.data.supplyRegions",
+          "reason": "path~name"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 8,
+      "top_candidates": [
+        {
+          "score": 13.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "propertyName",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+          "endpoint_method": "GET",
+          "row_path": "$.data.offerPropertyValues",
+          "reason": "path~property, parameter_value"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "enktPropertyId",
+          "sample_value": "4389",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+          "endpoint_method": "GET",
+          "row_path": "$.data.offerPropertyValues",
+          "reason": "path~property"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "enktPropertyValueId",
+          "sample_value": "930113",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+          "endpoint_method": "GET",
+          "row_path": "$.data.offerPropertyValues",
+          "reason": "path~property"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "propertyValueName",
+          "sample_value": "dona",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+          "endpoint_method": "GET",
+          "row_path": "$.data.offerPropertyValues",
+          "reason": "path~property"
+        }
+      ]
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetByNotifications",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(createDate, id, lazyLoader, name, status)",
+          "sample_keys": [
+            "createDate",
+            "id",
+            "lazyLoader",
+            "name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/common/Static/region",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 14,
+          "shape": "dict(description, id, name)",
+          "sample_keys": [
+            "description",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/common/Static/country?pageIndex=1&pageSize=20",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 20,
+          "shape": "dict(description, id, name)",
+          "sample_keys": [
+            "description",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?CountryId=1&OfferType=1&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 15,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 5,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=2354235&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=2354235&MaxQuantityTo=2532345&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=235&MaxQuantityTo=2532345&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 5,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=235&MaxQuantityTo=253234&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 5,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=235&MaxQuantityTo=25323&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 1,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=235&MaxQuantityTo=253&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=235&MaxQuantityTo=2535555&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 5,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[1].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data[2].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&NameOrNumber=yorli&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=235&MaxQuantityTo=2535555&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 1,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&NameOrNumber=yorliq&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&MinQuantityTo=235235&MaxQuantityFrom=235&MaxQuantityTo=2535555&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 1,
+          "shape": "dict(endDate, enktCode, enktProductId, id, maxQuantity, measure, minQuantity, name, offerNumber, photos, price, startDate, status, timeLeft, type)",
+          "sample_keys": [
+            "endDate",
+            "enktCode",
+            "enktProductId",
+            "id",
+            "maxQuantity",
+            "measure",
+            "minQuantity",
+            "name",
+            "offerNumber",
+            "photos",
+            "price",
+            "startDate",
+            "status",
+            "timeLeft",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.data[0].photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers/37653",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data.supplyRegions",
+          "row_count": 14,
+          "shape": "dict(regionId, regionName)",
+          "sample_keys": [
+            "regionId",
+            "regionName"
+          ]
+        },
+        {
+          "row_path": "$.data.offerPropertyValues",
+          "row_count": 2,
+          "shape": "dict(enktPropertyId, enktPropertyValueId, id, propertyName, propertyValueName)",
+          "sample_keys": [
+            "enktPropertyId",
+            "enktPropertyValueId",
+            "id",
+            "propertyName",
+            "propertyValueName"
+          ]
+        },
+        {
+          "row_path": "$.data.photos",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        },
+        {
+          "row_path": "$.data.documents",
+          "row_count": 1,
+          "shape": "dict(files, id)",
+          "sample_keys": [
+            "files",
+            "id"
+          ]
+        },
+        {
+          "row_path": "$.data.documents[0].files",
+          "row_count": 1,
+          "shape": "dict(id, path)",
+          "sample_keys": [
+            "id",
+            "path"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://new.cooperation.uz/e-shop",
+  "final_url": "https://new.cooperation.uz/e-shop/37653",
+  "title": "O'zbekiston Respublikasi Yangi Elektron kooperatsiya portali",
+  "network_entry_count": 139,
+  "request_failures": [
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?pageSize=15&pageIndex=1",
+      "method": "GET",
+      "resource_type": "xhr",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "resource_type": "xhr",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/offer/public/offers?OfferType=1&PriceFilterFrom=12&PriceFilterTo=13234&MinQuantityFrom=12345&pageSize=15&pageIndex=1",
+      "method": "GET",
+      "resource_type": "xhr",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "page_errors": [
+    "Cannot set properties of undefined (setting '_retry')",
+    "Cannot set properties of undefined (setting '_retry')",
+    "Cannot set properties of undefined (setting '_retry')"
+  ],
+  "error": null
+}

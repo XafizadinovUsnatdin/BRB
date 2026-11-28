@@ -1,0 +1,580 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 4,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "500",
+          "endpoint_url": "https://xarid-api-auction.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Common/GetNews",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 50,
+          "shape": "dict(content, created_date, ext, file_path, id, lang_id, name)",
+          "sample_keys": [
+            "content",
+            "created_date",
+            "ext",
+            "file_path",
+            "id",
+            "lang_id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-auction.uzex.uz/Common/GetCompletedDeals",
+      "method": "POST",
+      "status": 500,
+      "content_type": "application/json",
+      "post_data": "{\"region_ids\":[],\"from\":1,\"to\":12}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(message, status)",
+          "sample_keys": [
+            "message",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetRegions",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 14,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetCategories",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 88,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetDistricts/242",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 14,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetProducts/108163?keyword=",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 20,
+          "shape": "dict(category_id, category_name, id, name, product_code, rn, total_count, type_id)",
+          "sample_keys": [
+            "category_id",
+            "category_name",
+            "id",
+            "name",
+            "product_code",
+            "rn",
+            "total_count",
+            "type_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-auction.uzex.uz/Common/GetCompletedDeals",
+      "method": "POST",
+      "status": 500,
+      "content_type": "application/json",
+      "post_data": "{\"region_ids\":[],\"from\":1,\"to\":12,\"keyword\":\"122\",\"Price_From\":234,\"Price_To\":32452,\"region_id\":242,\"district_id\":482,\"tin\":\"343\",\"category_id\":108163,\"provider_tin\":\"3434\",\"date_from_format\":\"2026-05-03T19:00:00.000Z\",\"date_from\":\"04.05.2026 01:00\",\"date_to_format\":\"2026-06-23T11:33:23.000Z\",\"date_to\":\"23.06.2026 23:59\"}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(message, status)",
+          "sample_keys": [
+            "message",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetRegions",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 14,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetCategories",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 88,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Common/GetNews",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 50,
+          "shape": "dict(content, created_date, ext, file_path, id, lang_id, name)",
+          "sample_keys": [
+            "content",
+            "created_date",
+            "ext",
+            "file_path",
+            "id",
+            "lang_id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-auction.uzex.uz/Common/GetCompletedDeals",
+      "method": "POST",
+      "status": 500,
+      "content_type": "application/json",
+      "post_data": "{\"region_ids\":[],\"from\":1,\"to\":12}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(message, status)",
+          "sample_keys": [
+            "message",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-auction.uzex.uz/Common/GetCompletedDeals",
+      "method": "POST",
+      "status": 500,
+      "content_type": "application/json",
+      "post_data": "{\"region_ids\":[],\"from\":1,\"to\":12}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(message, status)",
+          "sample_keys": [
+            "message",
+            "status"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://xarid.uzex.uz/completed-deals/auction",
+  "final_url": "https://xarid.uzex.uz/completed-deals/auction",
+  "title": "DAVLAT XARIDLARI ELEKTRON TIZIMI",
+  "network_entry_count": 34,
+  "request_failures": [
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A83124999%3Ax%3A16134%3Ay%3A13653%3At%3A1551%3Ap%3AX%3BAAAA%C2%84%C2%89*A*%3AX%3A164%3AY%3A218&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696063&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A431331939%3Ax%3A21845%3Ay%3A45874%3At%3A1358%3Ap%3AW%3F*A**AAAA*%3AX%3A870%3AY%3A675&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696043&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A961853796%3Ax%3A48954%3Ay%3A8899%3At%3A1167%3Ap%3AAA*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A680%3AY%3A332&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696024&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A834816369%3Ax%3A43440%3Ay%3A44057%3At%3A1129%3Ap%3AAAAA%C2%84%C2%89*A*%3AX%3A240%3AY%3A236&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696020&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A780966461%3Ax%3A21747%3Ay%3A10627%3At%3A1237%3Ap%3AA1A1A**AAA2A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A605%3AY%3A503&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696031&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A64474275%3Ax%3A38174%3Ay%3A0%3At%3A1308%3Ap%3APAAA4A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A668%3AY%3A500&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696038&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A1033909546%3Ax%3A33824%3Ay%3A21845%3At%3A1209%3Ap%3APA1AAAA1A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A1115%3AY%3A356&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696028&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A329737586%3Ax%3A3300%3Ay%3A51117%3At%3A1356%3Ap%3AA**AAAA*%3AX%3A864%3AY%3A683&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696043&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A373285453%3Ax%3A23467%3Ay%3A0%3At%3A1548%3Ap%3A%3BAAAA%C2%84%C2%89*A*%3AX%3A160%3AY%3A204&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696062&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A584709874%3Ax%3A55021%3Ay%3A25644%3At%3A1496%3Ap%3AA1AA*AAA8A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A728%3AY%3A710&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696057&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A308025868%3Ax%3A29914%3Ay%3A54137%3At%3A1218%3Ap%3APA1AA*AAA3A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A1023%3AY%3A448&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696029&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A439434132%3Ax%3A14332%3Ay%3A40777%3At%3A1370%3Ap%3APA1AAAA7A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A1081%3AY%3A612&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696045&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A904880526%3Ax%3A39195%3Ay%3A9018%3At%3A1316%3Ap%3AA6A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A620%3AY%3A579&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696039&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A655740812%3Ax%3A8513%3Ay%3A58100%3At%3A1244%3Ap%3AA*AAA3A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A963%3AY%3A456&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696032&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A870788993%3Ax%3A26214%3Ay%3A34327%3At%3A1431%3Ap%3AWA*AAA8A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A751%3AY%3A711&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696051&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A401221140%3Ax%3A38546%3Ay%3A46810%3At%3A1517%3Ap%3AsAA8A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A458%3AY%3A718&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696059&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A288938826%3Ax%3A22527%3Ay%3A36863%3At%3A1363%3Ap%3AW%5D1b1%5C%5BA1**AAAA*%3AX%3A911%3AY%3A776&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696044&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A663380578%3Ax%3A43440%3Ay%3A48099%3At%3A1132%3Ap%3A%3BAAAA%C2%84%C2%89*A*%3AX%3A240%3AY%3A236&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696021&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A969375193%3Ax%3A25225%3Ay%3A27670%3At%3A1337%3Ap%3APAAAAA7A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A976%3AY%3A603&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696041&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A107040572%3Ax%3A57343%3Ay%3A18431%3At%3A1376%3Ap%3AW%5D2b3%5C%5BA1**AAAA*%3AX%3A1088%3AY%3A831&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696045&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A947422057%3Ax%3A20065%3Ay%3A30583%3At%3A1278%3Ap%3ASAAAA2A1A**AAA5A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A1006%3AY%3A448&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696035&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A111984932%3Ax%3A27080%3Ay%3A4012%3At%3A1319%3Ap%3AAAA6A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A625%3AY%3A597&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696039&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A290541559%3Ax%3A30738%3Ay%3A12255%3At%3A1227%3Ap%3AA2A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A568%3AY%3A416&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696030&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A169568584%3Ax%3A5748%3Ay%3A26214%3At%3A1085%3Ap%3A%3FAA%3AX%3A1240%3AY%3A562&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696016&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A676671271%3Ax%3A4123%3Ay%3A36601%3At%3A1152%3Ap%3A%3FAA2AAAA**A1AA%C2%84%C2%89*A*%3AX%3A1117%3AY%3A243&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696023&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A346750886%3Ax%3A31694%3Ay%3A62685%3At%3A1270%3Ap%3APA1AA*AAA5A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A1028%3AY%3A526&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696035&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A246805266%3Ax%3A52455%3Ay%3A18932%3At%3A1257%3Ap%3APAAA4A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A720%3AY%3A513&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696033&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A320066064%3Ax%3A26214%3Ay%3A34327%3At%3A1419%3Ap%3AWA*AAA8A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A751%3AY%3A711&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696049&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A151395937%3Ax%3A26325%3Ay%3A37195%3At%3A1250%3Ap%3AA1A1A**AAA3A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A1024%3AY%3A518&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696033&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A422287172%3Ax%3A15669%3Ay%3A11397%3At%3A1230%3Ap%3APA1AA*AAA2A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A580%3AY%3A433&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696031&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A35230904%3Ax%3A26090%3Ay%3A17476%3At%3A1323%3Ap%3APAAA6A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A624%3AY%3A610&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696040&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A383442514%3Ax%3A40371%3Ay%3A17476%3At%3A1173%3Ap%3APAAAA*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A676%3AY%3A353&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696025&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A932104018%3Ax%3A49279%3Ay%3A4468%3At%3A1299%3Ap%3AA4A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A682%3AY%3A482&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696037&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A761395274%3Ax%3A13532%3Ay%3A45589%3At%3A1390%3Ap%3APA1AA*AAA8A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A574%3AY%3A717&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696047&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A1023063681%3Ax%3A9172%3Ay%3A46602%3At%3A1196%3Ap%3APAAAAA1A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A948%3AY%3A373&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696027&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A441264302%3Ax%3A45238%3Ay%3A43422%3At%3A1487%3Ap%3A%3F2AA1AAA**A1AA%C2%84%C2%89*A*%3AX%3A1137%3AY%3A771&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696056&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://mc.yandex.ru/clmap/96874542?page-url=https%3A%2F%2Fxarid.uzex.uz%2Fcompleted-deals%2Fauction&pointer-click=rn%3A188939959%3Ax%3A26214%3Ay%3A34327%3At%3A1443%3Ap%3AWA*AAA8A*A1AAA**A1AA%C2%84%C2%89*A*%3AX%3A751%3AY%3A711&hidv2=3362969366535078144&browser-info=u%3A1781695908866795898%3Av%3A2540%3Avf%3Apupr1nz2snmtoqrshzj5yg66c91pb%3Arqnl%3A1%3Ast%3A1781696052&t=gdpr(14)ti(1)",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "page_errors": [],
+  "error": null
+}

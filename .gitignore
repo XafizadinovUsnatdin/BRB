@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Python Virtual Environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Next.js and build output
+.next/
+**/.next/
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment Variables & Secrets
+.env
+**/.env
+.env*.local
+
+# Large Database dumps and SQLite files
+*.sqlite3
+*.sqlite
+*.dump
+*.db
+
+# Archives and Large Binaries
+*.rar
+*.zip
+*.7z
+*.tar.gz
+
+# Logs
+*.log
+logs/
+**/logs/
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

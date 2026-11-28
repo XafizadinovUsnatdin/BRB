@@ -1,0 +1,3481 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 132,
+      "top_candidates": [
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.activate_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.agree_objections_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.bind_procedure_with_obscura",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.cancel_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.check_docs_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.child_procedure_ended",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.child_procedure_started",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.choose_winner_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        }
+      ]
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 5,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "result.rights_list.get_lots",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~lot"
+        },
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "result.rights_list.stop_lot",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~lot"
+        }
+      ]
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 134,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "prop_name",
+          "sample_value": "Единица измерения",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[0].product.product_properties",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "prop_name",
+          "sample_value": "Ўлчов бирлиги",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[1].product.product_properties",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "prop_name",
+          "sample_value": "Единица измерения",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[2].product.product_properties",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "val_name",
+          "sample_value": "шт",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[0].product.product_properties",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "val_name",
+          "sample_value": "дона",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[1].product.product_properties",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "val_name",
+          "sample_value": "компл.",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[2].product.product_properties",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "prop_name",
+          "sample_value": "Термическое состояние",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.__product_ktru.value",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "prop_name",
+          "sample_value": "Термическое состояние",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.product.value.product_properties",
+          "reason": "path~name"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 58,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "desc",
+          "sample_value": "Ушбу тизимда рўйхатдан ўтган давлат харидлари буюртмачилари, етказиб берувчилари ва бошқа иштирокчиларининг тўлиқ рўйхати",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu[0].items",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "desc",
+          "sample_value": "Тизимнинг ишлаши ҳақида маълумот",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu[1].items",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "desc",
+          "sample_value": "Ваколатли давлат органи билан имзоланган шартномага мувофиқ савдоларни ўтказиш учун операторнинг воситачилик йиғим миқдори",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu[2].items",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "items[0].desc",
+          "sample_value": "Ваколатли давлат органи билан имзоланган шартномага мувофиқ савдоларни ўтказиш учун операторнинг воситачилик йиғим миқдори",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "result.rights_list.agree_with_conditions",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~condition"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "result.rights_list.catch_the_options",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~option"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "result.rights_list.del_field",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~field"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "result.rights_list.get_field_settings",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~field"
+        }
+      ]
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 261,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.017d1eda-fb94-fe04-913e-7c656c2a2f98.date_start",
+          "sample_value": "2025-03-06T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.04747f53-3e21-2bd3-7457-97f22c407f8f.date_start",
+          "sample_value": "2025-11-15T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.127dfdce-f9c0-6959-81b6-b4bc447329a3.date_start",
+          "sample_value": "2026-01-25T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.12ad7a2f-8347-51b9-f114-1a0a963245d6.date_start",
+          "sample_value": "2026-04-13T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.13830edb-e401-fb6a-8e15-823116045ba2.date_start",
+          "sample_value": "2025-06-04T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.165cdcd6-1f83-74a3-afaf-83e899d43244.date_start",
+          "sample_value": "2025-11-27T04:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.1b1da195-82be-04da-c7f6-7060ae065d95.date_start",
+          "sample_value": "2026-06-03T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.23f91006-dabf-8c82-04c5-4a914528029c.date_start",
+          "sample_value": "2026-03-31T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        }
+      ]
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 2,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "result.rights_list.begin_agreement",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~begin"
+        }
+      ]
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 40,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.activate_exchange_contract",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.activate_instant_transaction_by_contract",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.bind_contract_to_proc",
+          "sample_value": "granted",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.callback_create_contract",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.contract_created",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.contract_task_result",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.contracts_panel",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.contracts_with_winners",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 2,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "result.rights_list.propose_price_to_seller",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~seller"
+        }
+      ]
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "result.rights_list.change_price_and_amount_ad",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~amount"
+        }
+      ]
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 5,
+      "top_candidates": [
+        {
+          "score": 5.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "result.23f91006-dabf-8c82-04c5-4a914528029c.en_US",
+          "sample_value": "<b>Attention, users!</b> Starting April 1st, updated commission fee terms apply to lots listed in the <b>BUSINESS PROCUREMENT</b> section on the <b>Hayot Birja</b> platform. <b>The maximum commission fee is set at 10,000 UZS</b> for both suppliers and customers. This format ensures transparent and convenient operating conditions for all participants. The updated tariffs apply to lots created starting from April 1st. <b>To take advantage of the new terms, we recommend re-listing your lots in the ...",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "currency_value"
+        }
+      ]
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.change_price",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.change_price_and_amount_ad",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.delete_price",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.delete_price_in_request",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.drop_all_old_prices",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.propose_price",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.propose_price_in_agreement_request",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.propose_price_to_seller",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 255,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.017d1eda-fb94-fe04-913e-7c656c2a2f98.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.04747f53-3e21-2bd3-7457-97f22c407f8f.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.127dfdce-f9c0-6959-81b6-b4bc447329a3.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.12ad7a2f-8347-51b9-f114-1a0a963245d6.status_type",
+          "sample_value": "success",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.13830edb-e401-fb6a-8e15-823116045ba2.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.165cdcd6-1f83-74a3-afaf-83e899d43244.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.1b1da195-82be-04da-c7f6-7060ae065d95.status_type",
+          "sample_value": "success",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.23f91006-dabf-8c82-04c5-4a914528029c.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.childs.reference_edit.params.list",
+          "row_count": 13,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.childs.partners.params.list",
+          "row_count": 5,
+          "shape": "dict(href, img, title)",
+          "sample_keys": [
+            "href",
+            "img",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xt-xarid.uz/lng/uz_UZ@cyrillic.json?d=18.06.2026,%2000:36:09",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(domain, locale_data)",
+          "sample_keys": [
+            "domain",
+            "locale_data"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_page\",\"params\":{\"id\":\"content\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.data.top_menu",
+          "row_count": 4,
+          "shape": "dict(items, label)",
+          "sample_keys": [
+            "items",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[0].items",
+          "row_count": 15,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[1].items",
+          "row_count": 12,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[2].items",
+          "row_count": 3,
+          "shape": "dict(desc, label, url)",
+          "sample_keys": [
+            "desc",
+            "label",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_links",
+          "row_count": 5,
+          "shape": "dict(desc, title, url)",
+          "sample_keys": [
+            "desc",
+            "title",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.list",
+          "row_count": 7,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.library",
+          "row_count": 5,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.external_company_requirements",
+          "row_count": 2,
+          "shape": "dict(content, title)",
+          "sample_keys": [
+            "content",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_area\",\"params\":{\"limit\":51,\"offset\":0,\"parent_id\":\"33\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 14,
+          "shape": "dict(has_children, id, name, parent_id)",
+          "sample_keys": [
+            "has_children",
+            "id",
+            "name",
+            "parent_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 10,
+          "shape": "dict(amount, cart_proc_keys, close_at, currency, debug_info, green, id, images, is_self_ad, min_amount, name, owner_legal_area_id, owner_registration_status, price, product, product_name, remain_time, status, unit)",
+          "sample_keys": [
+            "amount",
+            "cart_proc_keys",
+            "close_at",
+            "currency",
+            "debug_info",
+            "green",
+            "id",
+            "images",
+            "is_self_ad",
+            "min_amount",
+            "name",
+            "owner_legal_area_id",
+            "owner_registration_status",
+            "price",
+            "product",
+            "product_name",
+            "remain_time",
+            "status",
+            "unit"
+          ]
+        },
+        {
+          "row_path": "$.result[0].product.product_properties",
+          "row_count": 2,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[1].product.product_properties",
+          "row_count": 1,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[2].product.product_properties",
+          "row_count": 1,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_ad\",\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_unit\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 46,
+          "shape": "dict(anno, code, gnk_code, is_normal, name, okei_id, plural, sort)",
+          "sample_keys": [
+            "anno",
+            "code",
+            "gnk_code",
+            "is_normal",
+            "name",
+            "okei_id",
+            "plural",
+            "sort"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_enkt_products\",\"op\":\"read\",\"limit\":51,\"offset\":0,\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 51,
+          "shape": "dict(category_id, code, deleted_at, id, inserted_at, name, product_id, product_name, type, updated_at)",
+          "sample_keys": [
+            "category_id",
+            "code",
+            "deleted_at",
+            "id",
+            "inserted_at",
+            "name",
+            "product_id",
+            "product_name",
+            "type",
+            "updated_at"
+          ]
+        },
+        {
+          "row_path": "$.result[0].name",
+          "row_count": 3,
+          "shape": "dict(LOCALE, VALUE)",
+          "sample_keys": [
+            "LOCALE",
+            "VALUE"
+          ]
+        },
+        {
+          "row_path": "$.result[1].name",
+          "row_count": 3,
+          "shape": "dict(LOCALE, VALUE)",
+          "sample_keys": [
+            "LOCALE",
+            "VALUE"
+          ]
+        },
+        {
+          "row_path": "$.result[2].name",
+          "row_count": 3,
+          "shape": "dict(LOCALE, VALUE)",
+          "sample_keys": [
+            "LOCALE",
+            "VALUE"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status_tender\",\"params\":{\"scope\":\"public\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 16,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status\",\"params\":{\"scope\":\"public\",\"type\":\"contest\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 7,
+          "shape": "dict(code, id, name, scope, type)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name",
+            "scope",
+            "type"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_master_agreement\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_selection\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 17,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_request_proposals\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_country\",\"op\":\"read\",\"query\":\"u\",\"limit\":51,\"offset\":0,\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 17,
+          "shape": "dict(code, code2, id, name)",
+          "sample_keys": [
+            "code",
+            "code2",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(amount, cart_proc_keys, close_at, currency, debug_info, green, id, images, is_self_ad, min_amount, name, owner_legal_area_id, owner_registration_status, price, product, product_name, remain_time, status, unit)",
+          "sample_keys": [
+            "amount",
+            "cart_proc_keys",
+            "close_at",
+            "currency",
+            "debug_info",
+            "green",
+            "id",
+            "images",
+            "is_self_ad",
+            "min_amount",
+            "name",
+            "owner_legal_area_id",
+            "owner_registration_status",
+            "price",
+            "product",
+            "product_name",
+            "remain_time",
+            "status",
+            "unit"
+          ]
+        },
+        {
+          "row_path": "$.result[0].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[1].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[2].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_price\":1,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_price\":1,\"max_price\":23,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_price\":1,\"max_price\":23,\"min_amount_gte\":23,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_price\":1,\"max_price\":23,\"min_amount_gte\":23,\"min_amount_lte\":44,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_price\":1,\"max_price\":23,\"min_amount_gte\":23,\"min_amount_lte\":44,\"max_amount_gte\":34,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_price\":1,\"max_price\":23,\"min_amount_gte\":23,\"min_amount_lte\":44,\"max_amount_gte\":34,\"max_amount_lte\":345,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_price\":1,\"max_price\":23,\"min_amount_gte\":23,\"min_amount_lte\":44,\"max_amount_gte\":34,\"max_amount_lte\":345,\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"max_price\":23,\"min_amount_gte\":23,\"min_amount_lte\":44,\"max_amount_gte\":34,\"max_amount_lte\":345,\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"country\":[\"442\"],\"min_amount_gte\":23,\"min_amount_lte\":44,\"max_amount_gte\":34,\"max_amount_lte\":345,\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"min_amount_gte\":23,\"min_amount_lte\":44,\"max_amount_gte\":34,\"max_amount_lte\":345,\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"min_amount_gte\":23,\"max_amount_gte\":34,\"max_amount_lte\":345,\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"max_amount_gte\":34,\"max_amount_lte\":345,\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"max_amount_lte\":345,\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"green\":true,\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(amount, cart_proc_keys, close_at, currency, debug_info, green, id, images, is_self_ad, min_amount, name, owner_legal_area_id, owner_registration_status, price, product, product_name, remain_time, status, unit)",
+          "sample_keys": [
+            "amount",
+            "cart_proc_keys",
+            "close_at",
+            "currency",
+            "debug_info",
+            "green",
+            "id",
+            "images",
+            "is_self_ad",
+            "min_amount",
+            "name",
+            "owner_legal_area_id",
+            "owner_registration_status",
+            "price",
+            "product",
+            "product_name",
+            "remain_time",
+            "status",
+            "unit"
+          ]
+        },
+        {
+          "row_path": "$.result[0].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[1].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[2].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_proc\",\"params\":{\"proc_id\":\"7682731\",\"proc_key\":\"ad\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.fields.license.dataSource",
+          "row_count": 2,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.__product_ktru.value",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.header_type.source",
+          "row_count": 1,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.product.value.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.gtd.dataSource",
+          "row_count": 2,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_rights\",\"params\":{\"proc_id\":\"7682731\",\"proc_key\":\"ad\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.childs.reference_edit.params.list",
+          "row_count": 13,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.childs.partners.params.list",
+          "row_count": 5,
+          "shape": "dict(href, img, title)",
+          "sample_keys": [
+            "href",
+            "img",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xt-xarid.uz/lng/uz_UZ@cyrillic.json?d=18.06.2026,%2000:37:30",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(domain, locale_data)",
+          "sample_keys": [
+            "domain",
+            "locale_data"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_page\",\"params\":{\"id\":\"content\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.data.top_menu",
+          "row_count": 4,
+          "shape": "dict(items, label)",
+          "sample_keys": [
+            "items",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[0].items",
+          "row_count": 15,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[1].items",
+          "row_count": 12,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[2].items",
+          "row_count": 3,
+          "shape": "dict(desc, label, url)",
+          "sample_keys": [
+            "desc",
+            "label",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_links",
+          "row_count": 5,
+          "shape": "dict(desc, title, url)",
+          "sample_keys": [
+            "desc",
+            "title",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.list",
+          "row_count": 7,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.library",
+          "row_count": 5,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.external_company_requirements",
+          "row_count": 2,
+          "shape": "dict(content, title)",
+          "sample_keys": [
+            "content",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_enkt_products\",\"filters\":{\"product_id\":\"10.11.13.110_00001\"},\"limit\":1}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(category_id, code, deleted_at, id, inserted_at, name, product_id, product_name, type, updated_at)",
+          "sample_keys": [
+            "category_id",
+            "code",
+            "deleted_at",
+            "id",
+            "inserted_at",
+            "name",
+            "product_id",
+            "product_name",
+            "type",
+            "updated_at"
+          ]
+        },
+        {
+          "row_path": "$.result[0].name",
+          "row_count": 3,
+          "shape": "dict(LOCALE, VALUE)",
+          "sample_keys": [
+            "LOCALE",
+            "VALUE"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status_tender\",\"params\":{\"scope\":\"public\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 16,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_area\",\"params\":{\"limit\":51,\"offset\":0,\"parent_id\":\"33\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 14,
+          "shape": "dict(has_children, id, name, parent_id)",
+          "sample_keys": [
+            "has_children",
+            "id",
+            "name",
+            "parent_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status\",\"params\":{\"scope\":\"public\",\"type\":\"contest\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 7,
+          "shape": "dict(code, id, name, scope, type)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name",
+            "scope",
+            "type"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_selection\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 17,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_master_agreement\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_request_proposals\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(amount, cart_proc_keys, close_at, currency, debug_info, green, id, images, is_self_ad, min_amount, name, owner_legal_area_id, owner_registration_status, price, product, product_name, remain_time, status, unit)",
+          "sample_keys": [
+            "amount",
+            "cart_proc_keys",
+            "close_at",
+            "currency",
+            "debug_info",
+            "green",
+            "id",
+            "images",
+            "is_self_ad",
+            "min_amount",
+            "name",
+            "owner_legal_area_id",
+            "owner_registration_status",
+            "price",
+            "product",
+            "product_name",
+            "remain_time",
+            "status",
+            "unit"
+          ]
+        },
+        {
+          "row_path": "$.result[0].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[1].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[2].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_ad\",\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_unit\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 46,
+          "shape": "dict(anno, code, gnk_code, is_normal, name, okei_id, plural, sort)",
+          "sample_keys": [
+            "anno",
+            "code",
+            "gnk_code",
+            "is_normal",
+            "name",
+            "okei_id",
+            "plural",
+            "sort"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.childs.reference_edit.params.list",
+          "row_count": 13,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.childs.partners.params.list",
+          "row_count": 5,
+          "shape": "dict(href, img, title)",
+          "sample_keys": [
+            "href",
+            "img",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xt-xarid.uz/lng/uz_UZ@cyrillic.json?d=18.06.2026,%2000:37:33",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(domain, locale_data)",
+          "sample_keys": [
+            "domain",
+            "locale_data"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_page\",\"params\":{\"id\":\"content\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.data.top_menu",
+          "row_count": 4,
+          "shape": "dict(items, label)",
+          "sample_keys": [
+            "items",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[0].items",
+          "row_count": 15,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[1].items",
+          "row_count": 12,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[2].items",
+          "row_count": 3,
+          "shape": "dict(desc, label, url)",
+          "sample_keys": [
+            "desc",
+            "label",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_links",
+          "row_count": 5,
+          "shape": "dict(desc, title, url)",
+          "sample_keys": [
+            "desc",
+            "title",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.list",
+          "row_count": 7,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.library",
+          "row_count": 5,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.external_company_requirements",
+          "row_count": 2,
+          "shape": "dict(content, title)",
+          "sample_keys": [
+            "content",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_rights\",\"params\":{\"proc_id\":\"7682731\",\"proc_key\":\"ad\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_proc\",\"params\":{\"proc_id\":\"7682731\",\"proc_key\":\"ad\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.fields.license.dataSource",
+          "row_count": 2,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.__product_ktru.value",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.header_type.source",
+          "row_count": 1,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.product.value.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.gtd.dataSource",
+          "row_count": 2,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_ad\",\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.childs.reference_edit.params.list",
+          "row_count": 13,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.childs.partners.params.list",
+          "row_count": 5,
+          "shape": "dict(href, img, title)",
+          "sample_keys": [
+            "href",
+            "img",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xt-xarid.uz/lng/uz_UZ@cyrillic.json?d=18.06.2026,%2000:37:56",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(domain, locale_data)",
+          "sample_keys": [
+            "domain",
+            "locale_data"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_page\",\"params\":{\"id\":\"content\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.data.top_menu",
+          "row_count": 4,
+          "shape": "dict(items, label)",
+          "sample_keys": [
+            "items",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[0].items",
+          "row_count": 15,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[1].items",
+          "row_count": 12,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[2].items",
+          "row_count": 3,
+          "shape": "dict(desc, label, url)",
+          "sample_keys": [
+            "desc",
+            "label",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_links",
+          "row_count": 5,
+          "shape": "dict(desc, title, url)",
+          "sample_keys": [
+            "desc",
+            "title",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.list",
+          "row_count": 7,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.library",
+          "row_count": 5,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.external_company_requirements",
+          "row_count": 2,
+          "shape": "dict(content, title)",
+          "sample_keys": [
+            "content",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_enkt_products\",\"filters\":{\"product_id\":\"10.11.13.110_00001\"},\"limit\":1}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(category_id, code, deleted_at, id, inserted_at, name, product_id, product_name, type, updated_at)",
+          "sample_keys": [
+            "category_id",
+            "code",
+            "deleted_at",
+            "id",
+            "inserted_at",
+            "name",
+            "product_id",
+            "product_name",
+            "type",
+            "updated_at"
+          ]
+        },
+        {
+          "row_path": "$.result[0].name",
+          "row_count": 3,
+          "shape": "dict(LOCALE, VALUE)",
+          "sample_keys": [
+            "LOCALE",
+            "VALUE"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status\",\"params\":{\"scope\":\"public\",\"type\":\"contest\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 7,
+          "shape": "dict(code, id, name, scope, type)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name",
+            "scope",
+            "type"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status_tender\",\"params\":{\"scope\":\"public\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 16,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_area\",\"params\":{\"limit\":51,\"offset\":0,\"parent_id\":\"33\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 14,
+          "shape": "dict(has_children, id, name, parent_id)",
+          "sample_keys": [
+            "has_children",
+            "id",
+            "name",
+            "parent_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_selection\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 17,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_master_agreement\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_request_proposals\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(amount, cart_proc_keys, close_at, currency, debug_info, green, id, images, is_self_ad, min_amount, name, owner_legal_area_id, owner_registration_status, price, product, product_name, remain_time, status, unit)",
+          "sample_keys": [
+            "amount",
+            "cart_proc_keys",
+            "close_at",
+            "currency",
+            "debug_info",
+            "green",
+            "id",
+            "images",
+            "is_self_ad",
+            "min_amount",
+            "name",
+            "owner_legal_area_id",
+            "owner_registration_status",
+            "price",
+            "product",
+            "product_name",
+            "remain_time",
+            "status",
+            "unit"
+          ]
+        },
+        {
+          "row_path": "$.result[0].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[1].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[2].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 429,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_ad\",\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error)",
+          "sample_keys": [
+            "error"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 429,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_unit\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error)",
+          "sample_keys": [
+            "error"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 429,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error)",
+          "sample_keys": [
+            "error"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 429,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error)",
+          "sample_keys": [
+            "error"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 429,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error)",
+          "sample_keys": [
+            "error"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 429,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error)",
+          "sample_keys": [
+            "error"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.childs.reference_edit.params.list",
+          "row_count": 13,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.childs.partners.params.list",
+          "row_count": 5,
+          "shape": "dict(href, img, title)",
+          "sample_keys": [
+            "href",
+            "img",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xt-xarid.uz/lng/uz_UZ@cyrillic.json?d=18.06.2026,%2000:38:12",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(domain, locale_data)",
+          "sample_keys": [
+            "domain",
+            "locale_data"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_page\",\"params\":{\"id\":\"content\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.data.top_menu",
+          "row_count": 4,
+          "shape": "dict(items, label)",
+          "sample_keys": [
+            "items",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[0].items",
+          "row_count": 15,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[1].items",
+          "row_count": 12,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[2].items",
+          "row_count": 3,
+          "shape": "dict(desc, label, url)",
+          "sample_keys": [
+            "desc",
+            "label",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_links",
+          "row_count": 5,
+          "shape": "dict(desc, title, url)",
+          "sample_keys": [
+            "desc",
+            "title",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.list",
+          "row_count": 7,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.library",
+          "row_count": 5,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.external_company_requirements",
+          "row_count": 2,
+          "shape": "dict(content, title)",
+          "sample_keys": [
+            "content",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_enkt_products\",\"filters\":{\"product_id\":\"10.11.13.110_00001\"},\"limit\":1}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(category_id, code, deleted_at, id, inserted_at, name, product_id, product_name, type, updated_at)",
+          "sample_keys": [
+            "category_id",
+            "code",
+            "deleted_at",
+            "id",
+            "inserted_at",
+            "name",
+            "product_id",
+            "product_name",
+            "type",
+            "updated_at"
+          ]
+        },
+        {
+          "row_path": "$.result[0].name",
+          "row_count": 3,
+          "shape": "dict(LOCALE, VALUE)",
+          "sample_keys": [
+            "LOCALE",
+            "VALUE"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status_tender\",\"params\":{\"scope\":\"public\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 16,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_area\",\"params\":{\"limit\":51,\"offset\":0,\"parent_id\":\"33\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 14,
+          "shape": "dict(has_children, id, name, parent_id)",
+          "sample_keys": [
+            "has_children",
+            "id",
+            "name",
+            "parent_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_status\",\"params\":{\"scope\":\"public\",\"type\":\"contest\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 7,
+          "shape": "dict(code, id, name, scope, type)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name",
+            "scope",
+            "type"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_selection\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 17,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_request_proposals\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_master_agreement\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_online_shop_public\",\"op\":\"read\",\"limit\":10,\"offset\":0,\"filters\":{\"is_national\":false,\"product_id\":[\"10.11.13.110_00001\"],\"is_gos_shop\":true},\"fields\":[\"green\",\"product\",\"unit\",\"debug_info\",\"id\",\"publicated_at\",\"status\",\"name\",\"price\",\"close_at\",\"totalcost\",\"currency\",\"amount\",\"min_amount\",\"images\",\"owner_legal_area_id\",\"product_name\",\"remain_time\",\"is_self_ad\",\"cart_proc_keys\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 5,
+          "shape": "dict(amount, cart_proc_keys, close_at, currency, debug_info, green, id, images, is_self_ad, min_amount, name, owner_legal_area_id, owner_registration_status, price, product, product_name, remain_time, status, unit)",
+          "sample_keys": [
+            "amount",
+            "cart_proc_keys",
+            "close_at",
+            "currency",
+            "debug_info",
+            "green",
+            "id",
+            "images",
+            "is_self_ad",
+            "min_amount",
+            "name",
+            "owner_legal_area_id",
+            "owner_registration_status",
+            "price",
+            "product",
+            "product_name",
+            "remain_time",
+            "status",
+            "unit"
+          ]
+        },
+        {
+          "row_path": "$.result[0].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[1].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result[2].product.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_ad\",\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_unit\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 46,
+          "shape": "dict(anno, code, gnk_code, is_normal, name, okei_id, plural, sort)",
+          "sample_keys": [
+            "anno",
+            "code",
+            "gnk_code",
+            "is_normal",
+            "name",
+            "okei_id",
+            "plural",
+            "sort"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_rights\",\"params\":{\"proc_id\":\"7682731\",\"proc_key\":\"ad\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_proc\",\"params\":{\"proc_id\":\"7682731\",\"proc_key\":\"ad\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.fields.license.dataSource",
+          "row_count": 2,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.__product_ktru.value",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.header_type.source",
+          "row_count": 1,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.product.value.product_properties",
+          "row_count": 6,
+          "shape": "dict(prop_id, prop_name, prop_numb, val_name, val_numb, value_id)",
+          "sample_keys": [
+            "prop_id",
+            "prop_name",
+            "prop_numb",
+            "val_name",
+            "val_numb",
+            "value_id"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.gtd.dataSource",
+          "row_count": 2,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://xt-xarid.uz/procedure/ad",
+  "final_url": "https://xt-xarid.uz/ad/7682731/core",
+  "title": "Давлат харидлари электрон тизими",
+  "network_entry_count": 193,
+  "request_failures": [
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/71af691f-e7a6-4455-a140-983c82448e63",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/4f8451ab-6b39-4d7a-8b81-2ed7d891de70",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/d1bb802a-5e82-4abb-bca8-1b340a661d25",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "page_errors": [
+    "Cannot convert undefined or null to object",
+    "Cannot convert undefined or null to object"
+  ],
+  "error": null
+}

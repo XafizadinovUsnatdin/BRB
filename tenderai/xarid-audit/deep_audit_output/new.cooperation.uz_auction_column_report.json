@@ -1,0 +1,600 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "propertyName",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/auction/public/lots/579",
+          "endpoint_method": "GET",
+          "row_path": "$.data.lotProducts[0].properties",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "valueName",
+          "sample_value": "dona",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/auction/public/lots/579",
+          "endpoint_method": "GET",
+          "row_path": "$.data.lotProducts[0].properties",
+          "reason": "path~name"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 13.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "propertyName",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/auction/public/lots/579",
+          "endpoint_method": "GET",
+          "row_path": "$.data.lotProducts[0].properties",
+          "reason": "path~property, parameter_value"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "propertyId",
+          "sample_value": "3903",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/auction/public/lots/579",
+          "endpoint_method": "GET",
+          "row_path": "$.data.lotProducts[0].properties",
+          "reason": "path~property"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "propertyNumber",
+          "sample_value": "-1",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/auction/public/lots/579",
+          "endpoint_method": "GET",
+          "row_path": "$.data.lotProducts[0].properties",
+          "reason": "path~property"
+        }
+      ]
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 3,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "propertyNumber",
+          "sample_value": "-1",
+          "endpoint_url": "https://cabinet.cooperation.uz/api/auction/public/lots/579",
+          "endpoint_method": "GET",
+          "row_path": "$.data.lotProducts[0].properties",
+          "reason": "path~number"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetByNotifications",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(createDate, id, lazyLoader, name, status)",
+          "sample_keys": [
+            "createDate",
+            "id",
+            "lazyLoader",
+            "name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/common/Static/region",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 14,
+          "shape": "dict(description, id, name)",
+          "sample_keys": [
+            "description",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 10,
+          "shape": "dict(address, beginDate, companyName, endDate, id, lotNumber, name, price, productQuantity, providerCount, region, startPrice, statusId, timeLeft)",
+          "sample_keys": [
+            "address",
+            "beginDate",
+            "companyName",
+            "endDate",
+            "id",
+            "lotNumber",
+            "name",
+            "price",
+            "productQuantity",
+            "providerCount",
+            "region",
+            "startPrice",
+            "statusId",
+            "timeLeft"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1&filter=na",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 1,
+          "shape": "dict(address, beginDate, companyName, endDate, id, lotNumber, name, price, productQuantity, providerCount, region, startPrice, statusId, timeLeft)",
+          "sample_keys": [
+            "address",
+            "beginDate",
+            "companyName",
+            "endDate",
+            "id",
+            "lotNumber",
+            "name",
+            "price",
+            "productQuantity",
+            "providerCount",
+            "region",
+            "startPrice",
+            "statusId",
+            "timeLeft"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 10,
+          "shape": "dict(address, beginDate, companyName, endDate, id, lotNumber, name, price, productQuantity, providerCount, region, startPrice, statusId, timeLeft)",
+          "sample_keys": [
+            "address",
+            "beginDate",
+            "companyName",
+            "endDate",
+            "id",
+            "lotNumber",
+            "name",
+            "price",
+            "productQuantity",
+            "providerCount",
+            "region",
+            "startPrice",
+            "statusId",
+            "timeLeft"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 10,
+          "shape": "dict(address, beginDate, companyName, endDate, id, lotNumber, name, price, productQuantity, providerCount, region, startPrice, statusId, timeLeft)",
+          "sample_keys": [
+            "address",
+            "beginDate",
+            "companyName",
+            "endDate",
+            "id",
+            "lotNumber",
+            "name",
+            "price",
+            "productQuantity",
+            "providerCount",
+            "region",
+            "startPrice",
+            "statusId",
+            "timeLeft"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1&PriceFilterFrom=12",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 10,
+          "shape": "dict(address, beginDate, companyName, endDate, id, lotNumber, name, price, productQuantity, providerCount, region, startPrice, statusId, timeLeft)",
+          "sample_keys": [
+            "address",
+            "beginDate",
+            "companyName",
+            "endDate",
+            "id",
+            "lotNumber",
+            "name",
+            "price",
+            "productQuantity",
+            "providerCount",
+            "region",
+            "startPrice",
+            "statusId",
+            "timeLeft"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1&PriceFilterFrom=12&PriceFilterTo=234",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1&PriceFilterFrom=12&PriceFilterTo=234&MinQuantityFrom=24",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1&PriceFilterFrom=12&PriceFilterTo=234&MinQuantityFrom=24&MaxQuantityFrom=234",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1&PriceFilterFrom=12&PriceFilterTo=234&MinQuantityFrom=24&MinQuantityTo=234&MaxQuantityFrom=234",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1&PriceFilterFrom=12&PriceFilterTo=234&MinQuantityFrom=24&MinQuantityTo=234&MaxQuantityFrom=234&MaxQuantityTo=24",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(code, data, message, pagination)",
+          "sample_keys": [
+            "code",
+            "data",
+            "message",
+            "pagination"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 10,
+          "shape": "dict(address, beginDate, companyName, endDate, id, lotNumber, name, price, productQuantity, providerCount, region, startPrice, statusId, timeLeft)",
+          "sample_keys": [
+            "address",
+            "beginDate",
+            "companyName",
+            "endDate",
+            "id",
+            "lotNumber",
+            "name",
+            "price",
+            "productQuantity",
+            "providerCount",
+            "region",
+            "startPrice",
+            "statusId",
+            "timeLeft"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots/579",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data.lotProducts",
+          "row_count": 1,
+          "shape": "dict(code, currentPrice, description, enktCode, id, measure, name, nextPrice, properties, quantity, startPrice)",
+          "sample_keys": [
+            "code",
+            "currentPrice",
+            "description",
+            "enktCode",
+            "id",
+            "measure",
+            "name",
+            "nextPrice",
+            "properties",
+            "quantity",
+            "startPrice"
+          ]
+        },
+        {
+          "row_path": "$.data.lotProducts[0].properties",
+          "row_count": 7,
+          "shape": "dict(propertyId, propertyName, propertyNumber, valueId, valueName)",
+          "sample_keys": [
+            "propertyId",
+            "propertyName",
+            "propertyNumber",
+            "valueId",
+            "valueName"
+          ]
+        },
+        {
+          "row_path": "$.data.specialConditions",
+          "row_count": 4,
+          "shape": "dict(comment, id, name)",
+          "sample_keys": [
+            "comment",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/common/Static/region",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 14,
+          "shape": "dict(description, id, name)",
+          "sample_keys": [
+            "description",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/auction/public/lots?pageSize=10&pageIndex=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 10,
+          "shape": "dict(address, beginDate, companyName, endDate, id, lotNumber, name, price, productQuantity, providerCount, region, startPrice, statusId, timeLeft)",
+          "sample_keys": [
+            "address",
+            "beginDate",
+            "companyName",
+            "endDate",
+            "id",
+            "lotNumber",
+            "name",
+            "price",
+            "productQuantity",
+            "providerCount",
+            "region",
+            "startPrice",
+            "statusId",
+            "timeLeft"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://new.cooperation.uz/auction",
+  "final_url": "https://new.cooperation.uz/auction?page=1",
+  "title": "O'zbekiston Respublikasi Yangi Elektron kooperatsiya portali",
+  "network_entry_count": 72,
+  "request_failures": [],
+  "page_errors": [],
+  "error": null
+}

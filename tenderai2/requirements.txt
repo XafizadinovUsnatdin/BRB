@@ -1,0 +1,9 @@
+openai
+psycopg[binary]
+sqlalchemy
+pgvector
+sentence-transformers
+numpy
+python-dotenv
+rich
+tqdm

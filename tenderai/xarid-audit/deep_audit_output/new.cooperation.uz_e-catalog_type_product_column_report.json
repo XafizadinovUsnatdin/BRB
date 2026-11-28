@@ -1,0 +1,659 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "typeOffer",
+          "sample_value": "3",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~typeoffer"
+        }
+      ]
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 18,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning kategoriyasi",
+          "db_column": "category_name",
+          "field_path": "category",
+          "sample_value": "Mashina, uskuna va mexanizmlar; elektrotexnik uskuna; ularning qismlari",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~category"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning kategoriyasi",
+          "db_column": "category_name",
+          "field_path": "companyTnvedName",
+          "sample_value": "8516291000 Бўшлиқни ва тупроқни иситиш электроускуналари:– – бошқалар:– – – суюқлик билан тўлдирилган радиаторлар",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~companytnvedname"
+        }
+      ]
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 57,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "productName",
+          "sample_value": "Yog‘li elektr isitgich",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~product, path~product_name, path~productname, path~name"
+        },
+        {
+          "score": 40.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "productNameCyrl",
+          "sample_value": "YoG'LI ELEKTR ISITGICh",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~product, path~product_name, path~productname, path~name"
+        },
+        {
+          "score": 40.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "productNameUz",
+          "sample_value": "YOG‘LI ELEKTR ISITGICH",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~product, path~product_name, path~productname, path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "companyTnvedName",
+          "sample_value": "8516291000 Бўшлиқни ва тупроқни иситиш электроускуналари:– – бошқалар:– – – суюқлик билан тўлдирилган радиаторлар",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "measureName",
+          "sample_value": "штук",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "productQuantity",
+          "sample_value": "500",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~product"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "regionName",
+          "sample_value": "JIZZAX VILOYATI",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetByOffer?offerNumber=O1874471",
+          "endpoint_method": "GET",
+          "row_path": "$.result.offerDeliveryList",
+          "reason": "path~name"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "statusDate",
+          "sample_value": "2026-06-17T17:45:45.553977",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~statusdate, date"
+        }
+      ]
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "publicEndDate",
+          "sample_value": "2026-07-08T17:45:45.553979",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~enddate, date"
+        }
+      ]
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "offerNumber",
+          "sample_value": "O1874471",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 22.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "productQuantity",
+          "sample_value": "500",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~quantity, path~productquantity, numeric"
+        }
+      ]
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 20.0,
+          "column": "O'lchov birligi",
+          "db_column": "measure",
+          "field_path": "measureName",
+          "sample_value": "штук",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~measure, path~measurename"
+        }
+      ]
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "unitPrice",
+          "sample_value": "688000",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~price, numeric"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "statusDate",
+          "sample_value": "2026-06-17T17:45:45.553977",
+          "endpoint_url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/ShopOffertDealsCount",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error, id, result, statusCode)",
+          "sample_keys": [
+            "error",
+            "id",
+            "result",
+            "statusCode"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetByNotifications",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(createDate, id, lazyLoader, name, status)",
+          "sample_keys": [
+            "createDate",
+            "id",
+            "lazyLoader",
+            "name",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllTnVedCategory?take=100&skip=0",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 24,
+          "shape": "dict(count, id, name, photo)",
+          "sample_keys": [
+            "count",
+            "id",
+            "name",
+            "photo"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllTnVedCategory?take=100&skip=0",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 24,
+          "shape": "dict(count, id, name, photo)",
+          "sample_keys": [
+            "count",
+            "id",
+            "name",
+            "photo"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=noq",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error, id, result, statusCode)",
+          "sample_keys": [
+            "error",
+            "id",
+            "result",
+            "statusCode"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllTnVedCategory?take=100&skip=0",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 24,
+          "shape": "dict(count, id, name, photo)",
+          "sample_keys": [
+            "count",
+            "id",
+            "name",
+            "photo"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 12,
+          "shape": "dict(category, code, company, companyEnktName, companyRegionId, companyTnvedName, firstCompanyEnktCode, firstTnvedCategoryId, hasDisability, id, isCertificate, isInnovative, isSertificate, maxPart, measureName, minPart, offerNumber, photos, productName, productNameCyrl)",
+          "sample_keys": [
+            "category",
+            "code",
+            "company",
+            "companyEnktName",
+            "companyRegionId",
+            "companyTnvedName",
+            "firstCompanyEnktCode",
+            "firstTnvedCategoryId",
+            "hasDisability",
+            "id",
+            "isCertificate",
+            "isInnovative",
+            "isSertificate",
+            "maxPart",
+            "measureName",
+            "minPart",
+            "offerNumber",
+            "photos",
+            "productName",
+            "productNameCyrl",
+            "productNameUz",
+            "productQuantity",
+            "publicEndDate",
+            "statusDate",
+            "typeOffer",
+            "unitPrice"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://cabinet.cooperation.uz/api/common/Static/region",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.data",
+          "row_count": 14,
+          "shape": "dict(description, id, name)",
+          "sample_keys": [
+            "description",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 12,
+          "shape": "dict(category, code, company, companyEnktName, companyRegionId, companyTnvedName, firstCompanyEnktCode, firstTnvedCategoryId, hasDisability, id, isCertificate, isInnovative, isSertificate, maxPart, measureName, minPart, offerNumber, photos, productName, productNameCyrl)",
+          "sample_keys": [
+            "category",
+            "code",
+            "company",
+            "companyEnktName",
+            "companyRegionId",
+            "companyTnvedName",
+            "firstCompanyEnktCode",
+            "firstTnvedCategoryId",
+            "hasDisability",
+            "id",
+            "isCertificate",
+            "isInnovative",
+            "isSertificate",
+            "maxPart",
+            "measureName",
+            "minPart",
+            "offerNumber",
+            "photos",
+            "productName",
+            "productNameCyrl",
+            "productNameUz",
+            "productQuantity",
+            "publicEndDate",
+            "statusDate",
+            "typeOffer",
+            "unitPrice"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&firstTnvedCategoryId=10",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 12,
+          "shape": "dict(category, code, company, companyEnktName, companyRegionId, companyTnvedName, firstCompanyEnktCode, firstTnvedCategoryId, hasDisability, id, isCertificate, isInnovative, isSertificate, maxPart, measureName, minPart, offerNumber, photos, productName, productNameCyrl)",
+          "sample_keys": [
+            "category",
+            "code",
+            "company",
+            "companyEnktName",
+            "companyRegionId",
+            "companyTnvedName",
+            "firstCompanyEnktCode",
+            "firstTnvedCategoryId",
+            "hasDisability",
+            "id",
+            "isCertificate",
+            "isInnovative",
+            "isSertificate",
+            "maxPart",
+            "measureName",
+            "minPart",
+            "offerNumber",
+            "photos",
+            "productName",
+            "productNameCyrl",
+            "productNameUz",
+            "productQuantity",
+            "publicEndDate",
+            "statusDate",
+            "typeOffer",
+            "unitPrice"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-admin/Reference/GetAllDistrict?skip=0&take=500",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 210,
+          "shape": "dict(districtCode, id, name, positionNumber, regionId, regionModel, soato)",
+          "sample_keys": [
+            "districtCode",
+            "id",
+            "name",
+            "positionNumber",
+            "regionId",
+            "regionModel",
+            "soato"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetByOffer?offerNumber=O1874471",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.offerDeliveryList",
+          "row_count": 14,
+          "shape": "dict(districtId, districtName, id, regionId, regionName)",
+          "sample_keys": [
+            "districtId",
+            "districtName",
+            "id",
+            "regionId",
+            "regionName"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-shop/LotRequest/CheckRequest?offerId=850523",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error, id, result, statusCode)",
+          "sample_keys": [
+            "error",
+            "id",
+            "result",
+            "statusCode"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://new.cooperation.uz/e-catalog?type=product",
+  "final_url": "https://new.cooperation.uz/e-catalog/10/O1874471",
+  "title": "O'zbekiston Respublikasi Yangi Elektron kooperatsiya portali",
+  "network_entry_count": 119,
+  "request_failures": [
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=ndns&firstTnvedCategoryId=10",
+      "method": "GET",
+      "resource_type": "xhr",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=ndns&firstTnvedCategoryId=10",
+      "method": "GET",
+      "resource_type": "xhr",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://new.cooperation.uz/ocelot/api-client/Client/GetAllOffer?OfferType=1&skip=0&take=12&productName=&categoryId=10&from=23&to=24+324&firstTnvedCategoryId=10",
+      "method": "GET",
+      "resource_type": "xhr",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "page_errors": [],
+  "error": null
+}

@@ -1,0 +1,641 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 18,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer_name",
+          "sample_value": "Судлар фаолиятини таъминлаш департаменти Кораколпогистон Республикаси худудий булими",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~customer, path~customername, path~customer_name"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer_inn",
+          "sample_value": "207251524",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer_region_name",
+          "sample_value": "Республика Каракалпакстан",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~customer"
+        }
+      ]
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "type_name",
+          "sample_value": "Бюджет",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~type_name"
+        }
+      ]
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 12,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "lot_display_no",
+          "sample_value": "261111145338506",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~lot, path~lot_display_no, path~display_no"
+        },
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "lot_id",
+          "sample_value": "5338506",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~lot"
+        }
+      ]
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Tovar/xizmatning kategoriyasi",
+          "db_column": "category_name",
+          "field_path": "category_name",
+          "sample_value": "Услуги по оптовой и розничной торговле и услуги по ремонту автотранспортных средств и мотоциклов",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~category, path~category_name, path~category.name"
+        }
+      ]
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 48,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "product_name",
+          "sample_value": "Услуга по текущему ремонту транспортных средств",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~product, path~product_name, path~productname, path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "category_name",
+          "sample_value": "Услуги по оптовой и розничной торговле и услуги по ремонту автотранспортных средств и мотоциклов",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "customer_name",
+          "sample_value": "Судлар фаолиятини таъминлаш департаменти Кораколпогистон Республикаси худудий булими",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "customer_region_name",
+          "sample_value": "Республика Каракалпакстан",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "deal_status_name",
+          "sample_value": "Новая",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "provider_name",
+          "sample_value": "\"AUTOARMAN-SERVIS\" xususiy korxonasi",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "provider_region_name",
+          "sample_value": "Республика Каракалпакстан",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "type_name",
+          "sample_value": "Бюджет",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "condition",
+          "sample_value": "Замена свеча зажигания 1 кт, замена свеча провод 1 кт для Нексия 2",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~condition"
+        }
+      ]
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "deal_date",
+          "sample_value": "2026-06-17T16:34:02",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~deal_date, date"
+        }
+      ]
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 18,
+      "top_candidates": [
+        {
+          "score": 20.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "provider_name",
+          "sample_value": "\"AUTOARMAN-SERVIS\" xususiy korxonasi",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~provider, path~provider_name"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "provider_inn",
+          "sample_value": "301274189",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~provider"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "provider_region_name",
+          "sample_value": "Республика Каракалпакстан",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~provider"
+        }
+      ]
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi STIR raqami",
+          "db_column": "provider_inn",
+          "field_path": "provider_inn",
+          "sample_value": "301274189",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~provider_inn"
+        }
+      ]
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "amount",
+          "sample_value": "1.0",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~amount, numeric"
+        }
+      ]
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 6,
+      "top_candidates": [
+        {
+          "score": 22.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "deal_cost",
+          "sample_value": "300000.0",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~deal_cost, path~deal_cost, numeric"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 24,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "deal_status_name",
+          "sample_value": "Новая",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~status_name, path~statusname, path~deal_status"
+        },
+        {
+          "score": 20.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "kazna_status",
+          "sample_value": "Договор Незарегистрирован",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~kazna_status"
+        },
+        {
+          "score": 20.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "kazna_status_id",
+          "sample_value": "0",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~kazna_status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "kazna_payment_status",
+          "sample_value": "Не оплачен",
+          "endpoint_url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetRegions",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 14,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetCategories",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 88,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Common/GetNews",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 50,
+          "shape": "dict(content, created_date, ext, file_path, id, lang_id, name)",
+          "sample_keys": [
+            "content",
+            "created_date",
+            "ext",
+            "file_path",
+            "id",
+            "lang_id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-shop.uzex.uz/Common/GetDealStatuses",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 8,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"region_ids\":[],\"display_on_shop\":0,\"display_on_national\":1,\"year_id\":2026,\"from\":1,\"to\":12}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 11,
+          "shape": "dict(amount, beneficiary, category_name, condition, customer_inn, customer_name, customer_region_name, deal_cost, deal_date, deal_id, deal_status_name, display_on_national, display_on_shop, founder, is_budget, js_properties, kazna_created_date, kazna_payment_status, kazna_status, kazna_status_id)",
+          "sample_keys": [
+            "amount",
+            "beneficiary",
+            "category_name",
+            "condition",
+            "customer_inn",
+            "customer_name",
+            "customer_region_name",
+            "deal_cost",
+            "deal_date",
+            "deal_id",
+            "deal_status_name",
+            "display_on_national",
+            "display_on_shop",
+            "founder",
+            "is_budget",
+            "js_properties",
+            "kazna_created_date",
+            "kazna_payment_status",
+            "kazna_status",
+            "kazna_status_id",
+            "lot_display_no",
+            "lot_id",
+            "pcp_count",
+            "product_name",
+            "provider_inn",
+            "provider_name",
+            "provider_region_name",
+            "rn",
+            "total_count",
+            "type_name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"region_ids\":[],\"display_on_shop\":0,\"display_on_national\":1,\"year_id\":2026,\"from\":13,\"to\":24}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 12,
+          "shape": "dict(amount, beneficiary, category_name, condition, customer_inn, customer_name, customer_region_name, deal_cost, deal_date, deal_id, deal_status_name, display_on_national, display_on_shop, founder, is_budget, js_properties, kazna_created_date, kazna_payment_status, kazna_status, kazna_status_id)",
+          "sample_keys": [
+            "amount",
+            "beneficiary",
+            "category_name",
+            "condition",
+            "customer_inn",
+            "customer_name",
+            "customer_region_name",
+            "deal_cost",
+            "deal_date",
+            "deal_id",
+            "deal_status_name",
+            "display_on_national",
+            "display_on_shop",
+            "founder",
+            "is_budget",
+            "js_properties",
+            "kazna_created_date",
+            "kazna_payment_status",
+            "kazna_status",
+            "kazna_status_id",
+            "lot_display_no",
+            "lot_id",
+            "pcp_count",
+            "product_name",
+            "provider_inn",
+            "provider_name",
+            "provider_region_name",
+            "rn",
+            "total_count",
+            "type_name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetDistricts/679",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 21,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-trade.uzex.uz/Lib/GetProducts/108163?keyword=",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 20,
+          "shape": "dict(category_id, category_name, id, name, product_code, rn, total_count, type_id)",
+          "sample_keys": [
+            "category_id",
+            "category_name",
+            "id",
+            "name",
+            "product_code",
+            "rn",
+            "total_count",
+            "type_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api-shop.uzex.uz/Common/GetCompletedDeals",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"region_ids\":[],\"display_on_shop\":0,\"display_on_national\":1,\"year_id\":0,\"from\":1,\"to\":12,\"keyword\":\"2324242\",\"customer_tin\":\"4353\",\"Price_From\":2343,\"Price_To\":234234,\"provider_tin\":\"234\",\"region_id\":679,\"district_id\":744,\"category_id\":108163,\"product_code\":\"03.12.30.190-00001\",\"status_id\":11,\"date_from_format\":\"2026-05-03T19:00:00.000Z\",\"date_from\":\"04.05.2026 01:00\",\"date_to_format\":\"2026-06-11T11:35:41.000Z\",\"date_to\":\"11.06.2026 23:59\"}",
+      "row_sets": []
+    }
+  ],
+  "requested_url": "https://xarid.uzex.uz/completed-deals/shop/national",
+  "final_url": "https://xarid.uzex.uz/completed-deals/shop/national",
+  "title": "DAVLAT XARIDLARI ELEKTRON TIZIMI",
+  "network_entry_count": 20,
+  "request_failures": [],
+  "page_errors": [],
+  "error": null
+}

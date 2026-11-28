@@ -1,0 +1,763 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 27,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer_name",
+          "sample_value": "Гулистон ва Театр журналлари бирлашган тахририяти давлат муассасаси",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~customer, path~customername, path~customer_name"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer_inn",
+          "sample_value": "307774449",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer_type_name",
+          "sample_value": "Budget buyurtmachi",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~customer"
+        }
+      ]
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "customer_type_name",
+          "sample_value": "Budget buyurtmachi",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~type_name"
+        }
+      ]
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "display_no",
+          "sample_value": "26110012495594",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~display_no"
+        }
+      ]
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 30.0,
+          "column": "Tovar/xizmatning kategoriyasi",
+          "db_column": "category_name",
+          "field_path": "category_name",
+          "sample_value": "“Guliston” Va “Teatr” jurnallarining 2026-yil 3-sonlarini choп etish xizmati uchun",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~category, path~category_name, path~category.name"
+        }
+      ]
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 81,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "category_name",
+          "sample_value": "“Guliston” Va “Teatr” jurnallarining 2026-yil 3-sonlarini choп etish xizmati uchun",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "currency_name",
+          "sample_value": "Сум",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "customer_name",
+          "sample_value": "Гулистон ва Театр журналлари бирлашган тахририяти давлат муассасаси",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "customer_type_name",
+          "sample_value": "Budget buyurtmachi",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "deal_contract_kazna_status_name",
+          "sample_value": "Yuborilmadi",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "deal_contract_status_name",
+          "sample_value": "Biriktirilmagan",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "deal_status_name",
+          "sample_value": "Bayonnoma shakllantirilgan",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "proposal_status_name",
+          "sample_value": "Протокол сформирован",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~name"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "start_cost",
+          "sample_value": "168300000.0",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start, numeric"
+        }
+      ]
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "deal_date",
+          "sample_value": "2026-06-17T16:50:13",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~deal_date, date"
+        }
+      ]
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 27,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "deal_contract_kazna_status_id",
+          "sample_value": "0",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "deal_contract_kazna_status_name",
+          "sample_value": "Yuborilmadi",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "deal_contract_status_name",
+          "sample_value": "Biriktirilmagan",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 18,
+      "top_candidates": [
+        {
+          "score": 20.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "provider_name",
+          "sample_value": "MChJ SILVER STAR PRINT",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~provider, path~provider_name"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "provider_inn",
+          "sample_value": "303001178",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~provider"
+        }
+      ]
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi STIR raqami",
+          "db_column": "provider_inn",
+          "field_path": "provider_inn",
+          "sample_value": "303001178",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~provider_inn"
+        }
+      ]
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 11,
+      "top_candidates": [
+        {
+          "score": 20.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency_name",
+          "sample_value": "Сум",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~currency, path~currency_name"
+        },
+        {
+          "score": 5.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "value",
+          "sample_value": "USD - Доллар США",
+          "endpoint_url": "https://apietender.uzex.uz/api/Libs/GetCurrencies",
+          "endpoint_method": "GET",
+          "row_path": "$",
+          "reason": "currency_value"
+        }
+      ]
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 22.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "deal_cost",
+          "sample_value": "158400000.0",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~deal_cost, path~deal_cost, numeric"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 45,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "deal_contract_kazna_status_name",
+          "sample_value": "Yuborilmadi",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~status_name, path~statusname, path~kazna_status"
+        },
+        {
+          "score": 40.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "deal_status_name",
+          "sample_value": "Bayonnoma shakllantirilgan",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~status_name, path~statusname, path~deal_status"
+        },
+        {
+          "score": 30.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "deal_contract_status_name",
+          "sample_value": "Biriktirilmagan",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~status_name, path~statusname"
+        },
+        {
+          "score": 30.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "proposal_status_name",
+          "sample_value": "Протокол сформирован",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~status_name, path~statusname"
+        },
+        {
+          "score": 20.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "deal_contract_kazna_status_id",
+          "sample_value": "0",
+          "endpoint_url": "https://apietender.uzex.uz/api/common/DealsList",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status, path~kazna_status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://apietender.uzex.uz/api/Libs/GetCategories",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 35,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Libs/GetRegions",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 14,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Libs/GetCurrencies",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 8,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Common/GetNotifications",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": []
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Common/GetDealStatus",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 15,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"From\":1,\"To\":20,\"currencyId\":null,\"System_Id\":0}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 19,
+          "shape": "dict(additional_protocol_file_date, additional_protocol_file_ext, additional_protocol_file_name, additional_protocol_file_path, additional_protocol_file_sizes, beneficiary, can_comment, category_name, contract_file_date, contract_file_ext, contract_file_name, contract_file_path, contract_file_sizes, currency_name, customer_inn, customer_name, customer_type_name, deal_contract_date, deal_contract_kazna_status_id, deal_contract_kazna_status_name)",
+          "sample_keys": [
+            "additional_protocol_file_date",
+            "additional_protocol_file_ext",
+            "additional_protocol_file_name",
+            "additional_protocol_file_path",
+            "additional_protocol_file_sizes",
+            "beneficiary",
+            "can_comment",
+            "category_name",
+            "contract_file_date",
+            "contract_file_ext",
+            "contract_file_name",
+            "contract_file_path",
+            "contract_file_sizes",
+            "currency_name",
+            "customer_inn",
+            "customer_name",
+            "customer_type_name",
+            "deal_contract_date",
+            "deal_contract_kazna_status_id",
+            "deal_contract_kazna_status_name",
+            "deal_contract_status_name",
+            "deal_cost",
+            "deal_date",
+            "deal_id",
+            "deal_status_name",
+            "display_no",
+            "founder",
+            "is_local_manufacturs",
+            "participants_count",
+            "proposal_status_name",
+            "provider_inn",
+            "provider_name",
+            "rn",
+            "start_cost",
+            "total_count",
+            "trade_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"From\":21,\"To\":40,\"currencyId\":null,\"System_Id\":0}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 19,
+          "shape": "dict(additional_protocol_file_date, additional_protocol_file_ext, additional_protocol_file_name, additional_protocol_file_path, additional_protocol_file_sizes, beneficiary, can_comment, category_name, contract_file_date, contract_file_ext, contract_file_name, contract_file_path, contract_file_sizes, currency_name, customer_inn, customer_name, customer_type_name, deal_contract_date, deal_contract_kazna_status_id, deal_contract_kazna_status_name)",
+          "sample_keys": [
+            "additional_protocol_file_date",
+            "additional_protocol_file_ext",
+            "additional_protocol_file_name",
+            "additional_protocol_file_path",
+            "additional_protocol_file_sizes",
+            "beneficiary",
+            "can_comment",
+            "category_name",
+            "contract_file_date",
+            "contract_file_ext",
+            "contract_file_name",
+            "contract_file_path",
+            "contract_file_sizes",
+            "currency_name",
+            "customer_inn",
+            "customer_name",
+            "customer_type_name",
+            "deal_contract_date",
+            "deal_contract_kazna_status_id",
+            "deal_contract_kazna_status_name",
+            "deal_contract_status_name",
+            "deal_cost",
+            "deal_date",
+            "deal_id",
+            "deal_status_name",
+            "display_no",
+            "founder",
+            "is_local_manufacturs",
+            "participants_count",
+            "proposal_status_name",
+            "provider_inn",
+            "provider_name",
+            "rn",
+            "start_cost",
+            "total_count",
+            "trade_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Common/GetCriteriaFiles/488705",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 12,
+          "shape": "dict(bids, field_id, name)",
+          "sample_keys": [
+            "bids",
+            "field_id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Libs/GetDistricts?regionId=2",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 19,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Libs/GetDistricts?regionId=3049",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 20,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/Libs/GetDistricts?regionId=12",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": null,
+      "row_sets": []
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"From\":21,\"To\":40,\"currencyId\":106,\"System_Id\":0,\"Keyword\":\"12\",\"PriceMin\":\"24\",\"PriceMax\":\"25354\",\"RegionId\":\"3049\",\"DistrictId\":\"3293\",\"StatusId\":\"12\",\"CustomerTin\":\"354\",\"customerName\":\"345\",\"ProviderTin\":\"345\",\"providerName\":\"dfgt\",\"DeadlineStart\":\"2026-06-01T11:50:52.000Z\",\"DeadlineEnd\":\"2026-06-03T11:50:52.000Z\"}",
+      "row_sets": []
+    },
+    {
+      "url": "https://apietender.uzex.uz/api/common/DealsList",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"From\":21,\"To\":40,\"currencyId\":null,\"System_Id\":0}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 19,
+          "shape": "dict(additional_protocol_file_date, additional_protocol_file_ext, additional_protocol_file_name, additional_protocol_file_path, additional_protocol_file_sizes, beneficiary, can_comment, category_name, contract_file_date, contract_file_ext, contract_file_name, contract_file_path, contract_file_sizes, currency_name, customer_inn, customer_name, customer_type_name, deal_contract_date, deal_contract_kazna_status_id, deal_contract_kazna_status_name)",
+          "sample_keys": [
+            "additional_protocol_file_date",
+            "additional_protocol_file_ext",
+            "additional_protocol_file_name",
+            "additional_protocol_file_path",
+            "additional_protocol_file_sizes",
+            "beneficiary",
+            "can_comment",
+            "category_name",
+            "contract_file_date",
+            "contract_file_ext",
+            "contract_file_name",
+            "contract_file_path",
+            "contract_file_sizes",
+            "currency_name",
+            "customer_inn",
+            "customer_name",
+            "customer_type_name",
+            "deal_contract_date",
+            "deal_contract_kazna_status_id",
+            "deal_contract_kazna_status_name",
+            "deal_contract_status_name",
+            "deal_cost",
+            "deal_date",
+            "deal_id",
+            "deal_status_name",
+            "display_no",
+            "founder",
+            "is_local_manufacturs",
+            "participants_count",
+            "proposal_status_name",
+            "provider_inn",
+            "provider_name",
+            "rn",
+            "start_cost",
+            "total_count",
+            "trade_id"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://etender.uzex.uz/deals-list",
+  "final_url": "https://etender.uzex.uz/deals-list",
+  "title": "Etender.uzex.uz",
+  "network_entry_count": 36,
+  "request_failures": [],
+  "page_errors": [],
+  "error": null
+}

@@ -1,0 +1,74 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: tenderai-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-tenderai}
+      POSTGRES_USER: ${POSTGRES_USER:-tenderai}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tenderai}
+    ports:
+      - "${POSTGRES_HOST_PORT:-55432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-tenderai} -d ${POSTGRES_DB:-tenderai}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    env_file:
+      - .env
+    depends_on:
+      db:
+        condition: service_healthy
+    stdin_open: true
+    tty: true
+    volumes:
+      - hf_cache:/models
+    profiles:
+      - app
+    command: ["python", "app.py"]
+
+  embedding-worker:
+    build: .
+    env_file:
+      - .env
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    volumes:
+      - hf_cache:/models
+    profiles:
+      - worker
+    command: ["python", "-m", "embedding.worker"]
+
+  download-model:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - hf_cache:/models
+    profiles:
+      - setup
+    command: ["python", "-m", "embedding.download_model"]
+
+  reembed:
+    build: .
+    env_file:
+      - .env
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - hf_cache:/models
+    profiles:
+      - jobs
+    command: ["python", "-u", "-m", "embedding.pgvector_migrate"]
+
+volumes:
+  postgres_data:
+  hf_cache:

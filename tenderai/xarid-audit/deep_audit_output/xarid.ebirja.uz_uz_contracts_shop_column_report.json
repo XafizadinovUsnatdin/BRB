@@ -1,0 +1,1133 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "CHIRCHIQ AVIATSIYA TA`MIRLASH ZAVODI DM",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "CHIRCHIQ AVIATSIYA TA`MIRLASH ZAVODI DM",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "CHIRCHIQ AVIATSIYA TA`MIRLASH ZAVODI DM",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "CHIRCHIQ AVIATSIYA TA`MIRLASH ZAVODI DM",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "DORKOMPLEKTSNAB SERVIS MCHJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "O'ZBEKFILM KINOKONSERNI DUK",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        }
+      ]
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot, path~lotnumber, path~lot_number, path~order.lot_number"
+        },
+        {
+          "score": 40.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot, path~lotnumber, path~lot_number, path~order.lot_number"
+        },
+        {
+          "score": 40.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot, path~lotnumber, path~lot_number, path~order.lot_number"
+        },
+        {
+          "score": 40.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot, path~lotnumber, path~lot_number, path~order.lot_number"
+        },
+        {
+          "score": 40.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020814",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot, path~lotnumber, path~lot_number, path~order.lot_number"
+        },
+        {
+          "score": 40.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020791",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot, path~lotnumber, path~lot_number, path~order.lot_number"
+        }
+      ]
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 2,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifierProperties",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop-view?id=17048",
+          "endpoint_method": "GET",
+          "row_path": "$.result.order.product_log.classifier_properties",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifierProperties",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop-view?id=17091",
+          "endpoint_method": "GET",
+          "row_path": "$.result.order.product_log.classifier_properties",
+          "reason": "path~classifier"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 2,
+      "top_candidates": [
+        {
+          "score": 23.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifierProperties",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop-view?id=17048",
+          "endpoint_method": "GET",
+          "row_path": "$.result.order.product_log.classifier_properties",
+          "reason": "path~properties, path~classifier_properties, parameter_value"
+        },
+        {
+          "score": 23.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifierProperties",
+          "sample_value": "O'lchov birligi",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop-view?id=17091",
+          "endpoint_method": "GET",
+          "row_path": "$.result.order.product_log.classifier_properties",
+          "reason": "path~properties, path~classifier_properties, parameter_value"
+        }
+      ]
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 15:21:05",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 14:47:20",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        }
+      ]
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:57:04",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 15:21:05",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 14:47:20",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        }
+      ]
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 42,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "number",
+          "sample_value": "XD26015499",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "number",
+          "sample_value": "XD26015499",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "number",
+          "sample_value": "XD26015499",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "number",
+          "sample_value": "XD26015499",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "order.lot_number",
+          "sample_value": "26521008020410",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "LIDER TEAM MCHJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "LIDER TEAM MCHJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "LIDER TEAM MCHJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "LIDER TEAM MCHJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "GEAR HUB MCHJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "YATT AXUNDJANOVA MUXABBAT LAZIZOVNA",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        }
+      ]
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        },
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        },
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        },
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        },
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        },
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        }
+      ]
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "100000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "100000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "100000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "100000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "4470000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "40000000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~price, numeric"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 21,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://xarid.ebirja.uz/api/auth/session",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict()",
+          "sample_keys": []
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(created_at, currency, customer, id, number, order, price, producer, status)",
+          "sample_keys": [
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "number",
+            "order",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=a",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(created_at, currency, customer, id, number, order, price, producer, status)",
+          "sample_keys": [
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "number",
+            "order",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=av",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(created_at, currency, customer, id, number, order, price, producer, status)",
+          "sample_keys": [
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "number",
+            "order",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20&search=avia",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 14,
+          "shape": "dict(created_at, currency, customer, id, number, order, price, producer, status)",
+          "sample_keys": [
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "number",
+            "order",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop-view?id=17091",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.order.product_log.region",
+          "row_count": 32,
+          "shape": "dict(id, parent, title_en, title_ru, title_uz, title_uzk, type)",
+          "sample_keys": [
+            "id",
+            "parent",
+            "title_en",
+            "title_ru",
+            "title_uz",
+            "title_uzk",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.result.order.product_log.images",
+          "row_count": 1,
+          "shape": "dict(day, hash, id, path, size, title, type)",
+          "sample_keys": [
+            "day",
+            "hash",
+            "id",
+            "path",
+            "size",
+            "title",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.result.order.product_log.classifier_properties",
+          "row_count": 1,
+          "shape": "dict(classifierProperties, id)",
+          "sample_keys": [
+            "classifierProperties",
+            "id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=0&perPage=20",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(created_at, currency, customer, id, number, order, price, producer, status)",
+          "sample_keys": [
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "number",
+            "order",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=1&perPage=20",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(created_at, currency, customer, id, number, order, price, producer, status)",
+          "sample_keys": [
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "number",
+            "order",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop?type=e-shop&currentPage=2&perPage=20",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(created_at, currency, customer, id, number, order, price, producer, status)",
+          "sample_keys": [
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "number",
+            "order",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-shop-view?id=17048",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.order.product_log.region",
+          "row_count": 205,
+          "shape": "dict(id, parent, title_en, title_ru, title_uz, title_uzk, type)",
+          "sample_keys": [
+            "id",
+            "parent",
+            "title_en",
+            "title_ru",
+            "title_uz",
+            "title_uzk",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.result.order.product_log.images",
+          "row_count": 1,
+          "shape": "dict(day, hash, id, path, size, title, type)",
+          "sample_keys": [
+            "day",
+            "hash",
+            "id",
+            "path",
+            "size",
+            "title",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.result.order.product_log.classifier_properties",
+          "row_count": 1,
+          "shape": "dict(classifierProperties, id)",
+          "sample_keys": [
+            "classifierProperties",
+            "id"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://xarid.ebirja.uz/uz/contracts/shop",
+  "final_url": "https://xarid.ebirja.uz/uz/contracts/shop/17048",
+  "title": "Davlat xaridlari | Toshkent tovar xomashyo birjasi",
+  "network_entry_count": 150,
+  "request_failures": [
+    {
+      "url": "https://app.ebirja.uz/uz/auth/loginkey",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/tender?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/selection?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/offer-requests?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/shop?platform_display=national-shop&_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/about?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/calculator?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contact?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/instructions?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/shop/17091?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/shop/17090?_rsc=tosir",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "page_errors": [],
+  "error": null
+}

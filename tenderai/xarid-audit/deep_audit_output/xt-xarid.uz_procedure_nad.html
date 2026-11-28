@@ -1,0 +1,157 @@
+<!DOCTYPE html><html><head><base href="/"><title>...</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><link rel="stylesheet" href="/css/theme.valkyrie.css?v=1.13.0_404"><script src="/js/iac.kernel.js?v=1.13.0_404"></script><script src="/js/iac.service.js?v=1.13.0_404"></script><style type="text/css">.iac-service-social {
+  display: flex;
+  margin: 0 -4px;
+  padding: 4px 0 0!important;
+  list-style: none;
+}
+.iac-service-social li {
+  padding: 0 4px;
+  margin-bottom: 12px;
+}
+.iac-service-social a {
+  display: flex;
+  background-color: #fff;
+  align-items: center;
+  text-decoration: none;
+  min-width: 28px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.iac-service-social a svg {
+  vertical-align: top;
+}
+.iac-service-social a svg path {
+  transition: fill 0.1s ease;
+}
+.iac-service-social a:hover svg path {
+  fill: #141414;
+}
+.iac-service-social a span {
+  text-indent: -9999px;
+}
+.iac-service-social.contact-icon li {
+  padding: 0 8px 0 0;
+}
+.iac-service-social.contact-icon a {
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius: 4px;
+}
+.iac-service-social.contact-icon:hover a {
+  background-color: #fff !important;
+}
+.iac-service-social.contact-icon:hover a:hover {
+  background-color: #eee !important;
+}
+.iac-service-social.contact-icon:hover a:hover .insta-circle {
+  fill: #eee;
+}
+.iac-service-social.contact-icon:hover .insta-circle {
+  fill: #fff;
+}
+.iac-service-social:hover a {
+  background-color: #bbb;
+}
+.iac-service-social:hover a:hover {
+  background-color: #fff;
+}
+.iac-service-social:hover .insta-circle {
+  fill: #bbb;
+}
+.iac-service-social.orange a,
+.iac-service-social.orange:hover a {
+  background-color: #ff7733;
+}
+.iac-service-social.orange a:hover,
+.iac-service-social.orange:hover a:hover {
+  background-color: #ff7733;
+}
+.iac-service-social.orange a circle,
+.iac-service-social.orange:hover a circle,
+.iac-service-social.orange a rect,
+.iac-service-social.orange:hover a rect,
+.iac-service-social.orange a path,
+.iac-service-social.orange:hover a path {
+  fill: #fff;
+}
+.iac-service-social.orange a.instagram circle.big,
+.iac-service-social.orange:hover a.instagram circle.big {
+  stroke: #ff7733;
+}
+.iac-service-social.orange a.instagram circle.small,
+.iac-service-social.orange:hover a.instagram circle.small {
+  fill: #ff7733;
+}
+</style><style type="text/css"></style><style type="text/css">.template-approval-user.ui-data-view-item {
+  border: 1px solid #ddd;
+}
+.template-approval-user.ui-data-view-item > .content > .props {
+  border-left-color: #ddd;
+}
+.template-approval-user.ui-data-view-item.status-accepted {
+  border-color: #b3dbb5 !important;
+}
+.template-approval-user.ui-data-view-item.status-accepted > .content > .props {
+  border-left-color: #b3dbb5 !important;
+}
+.template-approval-user.ui-data-view-item.status-rejected {
+  border-color: #dd7c7b !important;
+}
+.template-approval-user.ui-data-view-item.status-rejected > .content > .props {
+  border-left-color: #dd7c7b !important;
+}
+/* Separator between two columns (buyers/sellers) in approval view */
+.cols-separator-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.cols-separator-row > .col-sep-item {
+  padding: 0 16px;
+}
+/* Desktop: vertical divider */
+@media (min-width: 835px) {
+  .cols-separator-row > .col-sep-left {
+    border-right: 1px solid #E5E7EB;
+    margin-right: -1px;
+    /* collapse double borders next to cards */
+  }
+}
+/* Mobile: horizontal divider between stacked columns */
+@media (max-width: 767.98px) {
+  .cols-separator-row > .col-sep-left {
+    border-right: none;
+    border-bottom: 1px solid #E5E7EB;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+  }
+}
+/* Approval: additional participants under executor side */
+.approval-extras {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+}
+.approval-extras .approval-extra + .approval-extra {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+}
+.approval-extras h2 {
+  margin: 0 0 8px;
+}
+/* Approval sheet: separate toolbar action buttons instead of merged group */
+.approval-sheet .ui-data_content .toolbar .ui-action > .ui-btn-group > .ui-btn + .ui-btn {
+  margin-left: 6px !important;
+}
+.approval-sheet .ui-data_content .toolbar .ui-action > .ui-btn-group > .ui-btn {
+  border-radius: 4px !important;
+}
+.approval-sheet .ui-data_content .toolbar .ui-action > .ui-btn-group > .ui-btn:first-child:not(:last-child) {
+  border-top-right-radius: 4px !important;
+  border-bottom-right-radius: 4px !important;
+}
+.approval-sheet .ui-data_content .toolbar .ui-action > .ui-btn-group > .ui-btn:last-child:not(:first-child) {
+  border-top-left-radius: 4px !important;
+  border-bottom-left-radius: 4px !important;
+}
+</style></head><body><div id="app"><img style="max-width:320px;margin:50px auto;display:none" src="/img/logotype.svg" alt="logo" class="logo"><div id="iac-page-preloader" class="active"></div><div><!----> <div class="blackout"><div class="content"><span>429:</span>-Ошибка загрузки данных. Попробуйте обновить страницу.-</div></div></div><script src="./js/vue.min.js"></script><script src="./js/vue-router.min.js"></script><script src="./js/marked.min.js?v=1"></script><script src="./js/iac.packages.js?v=1.13.0_404"></script><script src="./launcher.js?v=1.13.0_404"></script></div></body></html>

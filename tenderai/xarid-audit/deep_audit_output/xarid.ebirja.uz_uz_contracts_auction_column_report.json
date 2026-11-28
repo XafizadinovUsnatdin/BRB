@@ -1,0 +1,958 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "O‘ZBEKISTON RESPUBLIKASI ICHKI ISHLAR VAZIRLIGINING XAVFSIZ SHAHAR TIZIMLARINI RIVOJLANTIR DM",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        },
+        {
+          "score": 10.0,
+          "column": "Buyurtmachi",
+          "db_column": "customer_name",
+          "field_path": "customer",
+          "sample_value": "O`ZBEKTELEKOM AJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~customer"
+        }
+      ]
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "auction_type",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~auction_type"
+        },
+        {
+          "score": 10.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "auction_type",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~auction_type"
+        }
+      ]
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "lot",
+          "sample_value": "26521007019600",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot"
+        },
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "lot",
+          "sample_value": "26521007013260",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~lot"
+        }
+      ]
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 38,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier",
+          "sample_value": "Reaktiv quvvat kompensatsiyasi qurilmasi",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier_properties.address",
+          "sample_value": "Zangiota tum,Mustaqillik 20",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier_properties.classifier_id",
+          "sample_value": "13249",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier_properties.count",
+          "sample_value": "10.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier_properties.count_live",
+          "sample_value": "0.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier_properties.count_used",
+          "sample_value": "10.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier_properties.created_at",
+          "sample_value": "2026-05-12 10:28:26",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning nomi",
+          "db_column": "product_name",
+          "field_path": "classifier_properties.created_by",
+          "sample_value": "1405",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~classifier"
+        }
+      ]
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 38,
+      "top_candidates": [
+        {
+          "score": 40.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.description",
+          "sample_value": "Qurilma sanoat va tarqatish tarmoqlarida elektr energiyasi samaradorligini oshirish, quvvat koeffitsientini (cosF) yaxshilash va kuchlanishni barqarorlashtirish uchun ishlatiladi.Kuchlanishli uch fazali elektr tarmoqlarida yuqori quvvat 380-400V. Nominal kuchlanish 400 V (0,4 kV). Chastotasi 50 Gs.Ilovalar toifasi - U3. Himoya klassi, IP-31.Nominal quvvat 0,5 dan 3000 (kiloVAr). Qurilma turI:Avtomatik (RQKQ) yuklamaga qarab qadamli sozlaydi va bosqichlarini yuklamaga qarab yoqadi/o‘chiradi, orti...",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~description, path~desc, path~properties, path~classifier_properties"
+        },
+        {
+          "score": 40.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.description",
+          "sample_value": "Генератор",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~description, path~desc, path~properties, path~classifier_properties"
+        },
+        {
+          "score": 20.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.address",
+          "sample_value": "Zangiota tum,Mustaqillik 20",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~properties, path~classifier_properties"
+        },
+        {
+          "score": 20.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.classifier_id",
+          "sample_value": "13249",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~properties, path~classifier_properties"
+        },
+        {
+          "score": 20.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.count",
+          "sample_value": "10.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~properties, path~classifier_properties"
+        },
+        {
+          "score": 20.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.count_live",
+          "sample_value": "0.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~properties, path~classifier_properties"
+        },
+        {
+          "score": 20.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.count_used",
+          "sample_value": "10.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~properties, path~classifier_properties"
+        },
+        {
+          "score": 20.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "classifier_properties.created_at",
+          "sample_value": "2026-05-12 10:28:26",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~properties, path~classifier_properties"
+        }
+      ]
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 2,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "total_sum",
+          "sample_value": "925000000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~total_sum, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "total_sum",
+          "sample_value": "2042492000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~total_sum, numeric"
+        }
+      ]
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 11,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "classifier_properties.created_at",
+          "sample_value": "2026-05-12 10:28:26",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "classifier_properties.created_at",
+          "sample_value": "2026-06-10 10:40:39",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:27:05",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "created_at",
+          "sample_value": "2026-05-15 16:51:03",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        }
+      ]
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 11,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "classifier_properties.created_at",
+          "sample_value": "2026-05-12 10:28:26",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "classifier_properties.created_at",
+          "sample_value": "2026-06-10 10:40:39",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-06-17 16:27:05",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma sanasi",
+          "db_column": "deal_date",
+          "field_path": "created_at",
+          "sample_value": "2026-05-15 16:51:03",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~created_at, date"
+        }
+      ]
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "number",
+          "sample_value": "XA26015487",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "number",
+          "sample_value": "XA26012335",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~number"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "NOVA UNIQUE MCHJ",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        },
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "producer",
+          "sample_value": "YATT ALIMUXAMEDOVA SHAXNOZA ZAIDOVNA",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~producer"
+        }
+      ]
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 11,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "quantity",
+          "sample_value": "10.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~quantity, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "quantity",
+          "sample_value": "5.00",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~quantity, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "position_count",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~position_count, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "position_count",
+          "sample_value": "6",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~position_count, numeric"
+        }
+      ]
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 9,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        },
+        {
+          "score": 10.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "currency",
+          "sample_value": "000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~currency"
+        }
+      ]
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 17,
+      "top_candidates": [
+        {
+          "score": 22.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "total_offer_price",
+          "sample_value": "333000000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, path~total_offer_price, numeric"
+        },
+        {
+          "score": 22.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "total_offer_price",
+          "sample_value": "1102945680",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, path~total_offer_price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "classifier_properties.tovarprice",
+          "sample_value": "9250000000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "offer_price",
+          "sample_value": "33300000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "92500000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "classifier_properties.tovarprice",
+          "sample_value": "40849840000",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "offer_price",
+          "sample_value": "220589136",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, numeric"
+        },
+        {
+          "score": 12.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "price",
+          "sample_value": "408498400",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~price, numeric"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 11,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "classifier_properties.status",
+          "sample_value": "400",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "classifier_properties.status",
+          "sample_value": "400",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+          "endpoint_method": "GET",
+          "row_path": "$.result.auction.auction_classifiers",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "1",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "status",
+          "sample_value": "2",
+          "endpoint_url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+          "endpoint_method": "GET",
+          "row_path": "$.result.data",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://xarid.ebirja.uz/api/auth/session",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict()",
+          "sample_keys": []
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(auction_type, created_at, currency, customer, id, lot, number, position_count, price, producer, status)",
+          "sample_keys": [
+            "auction_type",
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "lot",
+            "number",
+            "position_count",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=17079",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.auction.auction_classifiers",
+          "row_count": 1,
+          "shape": "dict(classifier, classifier_properties, country_of_origin, description, offer_price, price, quantity, total_offer_price, total_sum)",
+          "sample_keys": [
+            "classifier",
+            "classifier_properties",
+            "country_of_origin",
+            "description",
+            "offer_price",
+            "price",
+            "quantity",
+            "total_offer_price",
+            "total_sum"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=0&perPage=20&auction_type=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(auction_type, created_at, currency, customer, id, lot, number, position_count, price, producer, status)",
+          "sample_keys": [
+            "auction_type",
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "lot",
+            "number",
+            "position_count",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-auction?expand=classifiers,moderating,history&currentPage=1&perPage=20&auction_type=1",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.data",
+          "row_count": 20,
+          "shape": "dict(auction_type, created_at, currency, customer, id, lot, number, position_count, price, producer, status)",
+          "sample_keys": [
+            "auction_type",
+            "created_at",
+            "currency",
+            "customer",
+            "id",
+            "lot",
+            "number",
+            "position_count",
+            "price",
+            "producer",
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xarid-api.ebirja.uz/common/contract/external-auction-view?id=14116",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$.result.auction.auction_classifiers",
+          "row_count": 1,
+          "shape": "dict(classifier, classifier_properties, country_of_origin, description, offer_price, price, quantity, total_offer_price, total_sum)",
+          "sample_keys": [
+            "classifier",
+            "classifier_properties",
+            "country_of_origin",
+            "description",
+            "offer_price",
+            "price",
+            "quantity",
+            "total_offer_price",
+            "total_sum"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://xarid.ebirja.uz/uz/contracts/auction",
+  "final_url": "https://xarid.ebirja.uz/uz/contracts/auction/14116",
+  "title": "Reaktiv quvvat kompensatsiyasi qurilmasi | Lot №26521007013554 | Auksionlar - Davlat xaridlari | Davlat xaridlari",
+  "network_entry_count": 122,
+  "request_failures": [
+    {
+      "url": "https://xarid.ebirja.uz/uz?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/shop?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/national-shop?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/local-auction?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://app.ebirja.uz/uz/auth/loginkey",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_FAILED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/tender?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/selection?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/offer-requests?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/shop?platform_display=national-shop&_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/about?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/calculator?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contact?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/instructions?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/auction/17079?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://xarid.ebirja.uz/uz/contracts/auction/16023?_rsc=1mmh9",
+      "method": "GET",
+      "resource_type": "fetch",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "page_errors": [],
+  "error": null
+}

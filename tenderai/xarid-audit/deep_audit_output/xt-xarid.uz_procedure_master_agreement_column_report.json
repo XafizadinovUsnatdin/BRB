@@ -1,0 +1,1432 @@
+{
+  "columns": {
+    "Buyurtmachi": {
+      "db_column": "customer_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Portal": {
+      "db_column": "source_name",
+      "candidate_count": 2,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Portal",
+          "db_column": "source_name",
+          "field_path": "host",
+          "sample_value": "proc",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.comm_src_cp.actions",
+          "reason": "path~host"
+        },
+        {
+          "score": 10.0,
+          "column": "Portal",
+          "db_column": "source_name",
+          "field_path": "host",
+          "sample_value": "proc",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.comm_src.btn.rm.1.actions",
+          "reason": "path~host"
+        }
+      ]
+    },
+    "Savdo turi": {
+      "db_column": "procedure_type",
+      "candidate_count": 62,
+      "top_candidates": [
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.activate_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.agree_objections_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.bind_procedure_with_obscura",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.cancel_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.check_docs_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.child_procedure_ended",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.child_procedure_started",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        },
+        {
+          "score": 20.0,
+          "column": "Savdo turi",
+          "db_column": "procedure_type",
+          "field_path": "result.rights_list.choose_winner_procedure",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~procedure, path~proc"
+        }
+      ]
+    },
+    "Lot raqami": {
+      "db_column": "lot_display_no",
+      "candidate_count": 4,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "lot_id",
+          "sample_value": "1",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[0].meta.lots",
+          "reason": "path~lot"
+        },
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "total_sum_lot",
+          "sample_value": "0",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[0].meta.lots",
+          "reason": "path~lot"
+        },
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "result.rights_list.get_lots",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~lot"
+        },
+        {
+          "score": 10.0,
+          "column": "Lot raqami",
+          "db_column": "lot_display_no",
+          "field_path": "result.rights_list.stop_lot",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~lot"
+        }
+      ]
+    },
+    "Tovar/xizmatning kategoriyasi": {
+      "db_column": "category_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning nomi": {
+      "db_column": "product_name",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Tovar/xizmatning texnik parametri": {
+      "db_column": "condition",
+      "candidate_count": 24,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "desc",
+          "sample_value": "Ушбу тизимда рўйхатдан ўтган давлат харидлари буюртмачилари, етказиб берувчилари ва бошқа иштирокчиларининг тўлиқ рўйхати",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu[0].items",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "desc",
+          "sample_value": "Тизимнинг ишлаши ҳақида маълумот",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu[1].items",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "desc",
+          "sample_value": "Ваколатли давлат органи билан имзоланган шартномага мувофиқ савдоларни ўтказиш учун операторнинг воситачилик йиғим миқдори",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu[2].items",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "items[0].desc",
+          "sample_value": "Ваколатли давлат органи билан имзоланган шартномага мувофиқ савдоларни ўтказиш учун операторнинг воситачилик йиғим миқдори",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.data.top_menu",
+          "reason": "path~desc"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "params.base_group",
+          "sample_value": "general/comm_src",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.comm_src.btn.rm.1.actions",
+          "reason": "path~param"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "params.group",
+          "sample_value": "general/comm_src/<comm_src.0>",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.comm_src_cp.actions",
+          "reason": "path~param"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "params.group",
+          "sample_value": "general/comm_src/<comm_src.1>",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.comm_src.btn.rm.1.actions",
+          "reason": "path~param"
+        },
+        {
+          "score": 10.0,
+          "column": "Tovar/xizmatning texnik parametri",
+          "db_column": "condition",
+          "field_path": "params.marker",
+          "sample_value": "comm_src_cp",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result.fields.comm_src_cp.actions",
+          "reason": "path~param"
+        }
+      ]
+    },
+    "Boshlang'ich summa": {
+      "db_column": "start_cost",
+      "candidate_count": 58,
+      "top_candidates": [
+        {
+          "score": 12.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "total_sum_lot",
+          "sample_value": "0",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$.result[0].meta.lots",
+          "reason": "path~total_sum, numeric"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.017d1eda-fb94-fe04-913e-7c656c2a2f98.date_start",
+          "sample_value": "2025-03-06T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.04747f53-3e21-2bd3-7457-97f22c407f8f.date_start",
+          "sample_value": "2025-11-15T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.127dfdce-f9c0-6959-81b6-b4bc447329a3.date_start",
+          "sample_value": "2026-01-25T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.12ad7a2f-8347-51b9-f114-1a0a963245d6.date_start",
+          "sample_value": "2026-04-13T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.13830edb-e401-fb6a-8e15-823116045ba2.date_start",
+          "sample_value": "2025-06-04T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.165cdcd6-1f83-74a3-afaf-83e899d43244.date_start",
+          "sample_value": "2025-11-27T04:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        },
+        {
+          "score": 10.0,
+          "column": "Boshlang'ich summa",
+          "db_column": "start_cost",
+          "field_path": "result.1b1da195-82be-04da-c7f6-7060ae065d95.date_start",
+          "sample_value": "2026-06-03T19:00:00.000Z",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~start"
+        }
+      ]
+    },
+    "Lot bosilgan/E'lon joylashtirilgan sana": {
+      "db_column": "begin_date",
+      "candidate_count": 1,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Lot bosilgan/E'lon joylashtirilgan sana",
+          "db_column": "begin_date",
+          "field_path": "result.rights_list.begin_agreement",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~begin"
+        }
+      ]
+    },
+    "Shartnoma sanasi": {
+      "db_column": "deal_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Shartnoma raqami": {
+      "db_column": "contract_number",
+      "candidate_count": 20,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "error.error_number",
+          "sample_value": "cf098014-5273-4215-9270-12ecec2c0d57",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~number"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.activate_exchange_contract",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.activate_instant_transaction_by_contract",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.bind_contract_to_proc",
+          "sample_value": "granted",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.callback_create_contract",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.contract_created",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.contract_task_result",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma raqami",
+          "db_column": "contract_number",
+          "field_path": "result.rights_list.contracts_panel",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~contract"
+        }
+      ]
+    },
+    "Yetqazib beruvchi": {
+      "db_column": "provider_name",
+      "candidate_count": 1,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Yetqazib beruvchi",
+          "db_column": "provider_name",
+          "field_path": "result.rights_list.propose_price_to_seller",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~seller"
+        }
+      ]
+    },
+    "Yetqazib beruvchi STIR raqami": {
+      "db_column": "provider_inn",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Miqdori": {
+      "db_column": "amount",
+      "candidate_count": 1,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Miqdori",
+          "db_column": "amount",
+          "field_path": "result.rights_list.change_price_and_amount_ad",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~amount"
+        }
+      ]
+    },
+    "O'lchov birligi": {
+      "db_column": "measure",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Valyuta (UZS,USD,EURO,GBP,RUB)": {
+      "db_column": "currency",
+      "candidate_count": 1,
+      "top_candidates": [
+        {
+          "score": 5.0,
+          "column": "Valyuta (UZS,USD,EURO,GBP,RUB)",
+          "db_column": "currency",
+          "field_path": "result.23f91006-dabf-8c82-04c5-4a914528029c.en_US",
+          "sample_value": "<b>Attention, users!</b> Starting April 1st, updated commission fee terms apply to lots listed in the <b>BUSINESS PROCUREMENT</b> section on the <b>Hayot Birja</b> platform. <b>The maximum commission fee is set at 10,000 UZS</b> for both suppliers and customers. This format ensures transparent and convenient operating conditions for all participants. The updated tariffs apply to lots created starting from April 1st. <b>To take advantage of the new terms, we recommend re-listing your lots in the ...",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "currency_value"
+        }
+      ]
+    },
+    "Shartnoma summasi": {
+      "db_column": "deal_cost",
+      "candidate_count": 10,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.change_price",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.change_price_and_amount_ad",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.delete_price",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.delete_price_in_request",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.drop_all_old_prices",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.propose_price",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.propose_price_in_agreement_request",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnoma summasi",
+          "db_column": "deal_cost",
+          "field_path": "result.rights_list.propose_price_to_seller",
+          "sample_value": "denied",
+          "endpoint_url": "https://api.xt-xarid.uz/urpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~price"
+        }
+      ]
+    },
+    "Shartnomaning holati": {
+      "db_column": "deal_status_name",
+      "candidate_count": 53,
+      "top_candidates": [
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.017d1eda-fb94-fe04-913e-7c656c2a2f98.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.04747f53-3e21-2bd3-7457-97f22c407f8f.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.127dfdce-f9c0-6959-81b6-b4bc447329a3.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.12ad7a2f-8347-51b9-f114-1a0a963245d6.status_type",
+          "sample_value": "success",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.13830edb-e401-fb6a-8e15-823116045ba2.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.165cdcd6-1f83-74a3-afaf-83e899d43244.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.1b1da195-82be-04da-c7f6-7060ae065d95.status_type",
+          "sample_value": "success",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        },
+        {
+          "score": 10.0,
+          "column": "Shartnomaning holati",
+          "db_column": "deal_status_name",
+          "field_path": "result.23f91006-dabf-8c82-04c5-4a914528029c.status_type",
+          "sample_value": "info",
+          "endpoint_url": "https://api.xt-xarid.uz/rpc",
+          "endpoint_method": "POST",
+          "row_path": "$",
+          "reason": "path~status"
+        }
+      ]
+    },
+    "To'lov qilingan sana": {
+      "db_column": "payment_date",
+      "candidate_count": 0,
+      "top_candidates": []
+    },
+    "Jarima summasi": {
+      "db_column": "penalty_amount",
+      "candidate_count": 0,
+      "top_candidates": []
+    }
+  },
+  "endpoints": [
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_settings\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.childs.reference_edit.params.list",
+          "row_count": 13,
+          "shape": "dict(id, name)",
+          "sample_keys": [
+            "id",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.childs.partners.params.list",
+          "row_count": 5,
+          "shape": "dict(href, img, title)",
+          "sample_keys": [
+            "href",
+            "img",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"backend_storage_get\",\"params\":{\"scope\":\"global\",\"key\":\"store_banners\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://xt-xarid.uz/lng/uz_UZ@cyrillic.json?d=18.06.2026,%2000:39:18",
+      "method": "GET",
+      "status": 200,
+      "content_type": "application/json",
+      "post_data": null,
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(domain, locale_data)",
+          "sample_keys": [
+            "domain",
+            "locale_data"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_page\",\"params\":{\"id\":\"content\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.data.top_menu",
+          "row_count": 4,
+          "shape": "dict(items, label)",
+          "sample_keys": [
+            "items",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[0].items",
+          "row_count": 15,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[1].items",
+          "row_count": 12,
+          "shape": "dict(icon, label)",
+          "sample_keys": [
+            "icon",
+            "label"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_menu[2].items",
+          "row_count": 3,
+          "shape": "dict(desc, label, url)",
+          "sample_keys": [
+            "desc",
+            "label",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.top_links",
+          "row_count": 5,
+          "shape": "dict(desc, title, url)",
+          "sample_keys": [
+            "desc",
+            "title",
+            "url"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.list",
+          "row_count": 7,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.registries.library",
+          "row_count": 5,
+          "shape": "dict(icon, link, name, text)",
+          "sample_keys": [
+            "icon",
+            "link",
+            "name",
+            "text"
+          ]
+        },
+        {
+          "row_path": "$.result.data.external_company_requirements",
+          "row_count": 2,
+          "shape": "dict(content, title)",
+          "sample_keys": [
+            "content",
+            "title"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_master_agreement\",\"filters\":{\"scope\":\"public\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 11,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_area\",\"params\":{\"limit\":51,\"offset\":0,\"parent_id\":\"33\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 14,
+          "shape": "dict(has_children, id, name, parent_id)",
+          "sample_keys": [
+            "has_children",
+            "id",
+            "name",
+            "parent_id"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"ref\":\"ref_master_agreement_public\",\"op\":\"read\",\"limit\":51,\"offset\":0,\"filters\":{},\"fields\":[\"green\",\"id\",\"publicated_at\",\"status\",\"name\",\"good_count\",\"close_at\",\"totalcost\",\"currency\",\"lang\",\"part_count\",\"meta\"]}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(close_at, currency, good_count, green, id, lang, meta, name, part_count, publicated_at, status, totalcost)",
+          "sample_keys": [
+            "close_at",
+            "currency",
+            "good_count",
+            "green",
+            "id",
+            "lang",
+            "meta",
+            "name",
+            "part_count",
+            "publicated_at",
+            "status",
+            "totalcost"
+          ]
+        },
+        {
+          "row_path": "$.result[0].meta.lots",
+          "row_count": 1,
+          "shape": "dict(item_count, lot_id, total_sum_lot)",
+          "sample_keys": [
+            "item_count",
+            "lot_id",
+            "total_sum_lot"
+          ]
+        },
+        {
+          "row_path": "$.result[0].meta.good_maps",
+          "row_count": 10,
+          "shape": "dict(amount, category, category_id, category_type, id, lot_id, name, price, totalcost_item, unit)",
+          "sample_keys": [
+            "amount",
+            "category",
+            "category_id",
+            "category_type",
+            "id",
+            "lot_id",
+            "name",
+            "price",
+            "totalcost_item",
+            "unit"
+          ]
+        },
+        {
+          "row_path": "$.result[0].meta.good_maps[0].category.translations",
+          "row_count": 3,
+          "shape": "dict(category_id, id, locale, title)",
+          "sample_keys": [
+            "category_id",
+            "id",
+            "locale",
+            "title"
+          ]
+        },
+        {
+          "row_path": "$.result[0].meta.good_maps[1].category.translations",
+          "row_count": 3,
+          "shape": "dict(category_id, id, locale, title)",
+          "sample_keys": [
+            "category_id",
+            "id",
+            "locale",
+            "title"
+          ]
+        },
+        {
+          "row_path": "$.result[0].meta.good_maps[2].category.translations",
+          "row_count": 3,
+          "shape": "dict(category_id, id, locale, title)",
+          "sample_keys": [
+            "category_id",
+            "id",
+            "locale",
+            "title"
+          ]
+        },
+        {
+          "row_path": "$.result[0].meta.area_path",
+          "row_count": 4,
+          "shape": "dict(name, path)",
+          "sample_keys": [
+            "name",
+            "path"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_locale\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 6,
+          "shape": "dict(anno, code, name)",
+          "sample_keys": [
+            "anno",
+            "code",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref\",\"params\":{\"op\":\"read\",\"ref\":\"ref_status_master_agreement\",\"filters\":{}}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 13,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_rights\",\"params\":{\"proc_id\":\"586401\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_proc\",\"params\":{\"proc_id\":\"586401\"}}",
+      "row_sets": [
+        {
+          "row_path": "$.result.fields.proc_custom4.value",
+          "row_count": 2,
+          "shape": "dict(id, meta, name)",
+          "sample_keys": [
+            "id",
+            "meta",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.proform_file.value",
+          "row_count": 1,
+          "shape": "dict(id, meta, name)",
+          "sample_keys": [
+            "id",
+            "meta",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.proc_custom2.value",
+          "row_count": 10,
+          "shape": "dict(id, meta, name)",
+          "sample_keys": [
+            "id",
+            "meta",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.anno_file.value",
+          "row_count": 1,
+          "shape": "dict(id, meta, name)",
+          "sample_keys": [
+            "id",
+            "meta",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.master_template_file.value",
+          "row_count": 1,
+          "shape": "dict(id, meta, name)",
+          "sample_keys": [
+            "id",
+            "meta",
+            "name"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.comm_src_cp.actions",
+          "row_count": 1,
+          "shape": "dict(host, label, method, params, type)",
+          "sample_keys": [
+            "host",
+            "label",
+            "method",
+            "params",
+            "type"
+          ]
+        },
+        {
+          "row_path": "$.result.fields.comm_src.btn.rm.1.actions",
+          "row_count": 1,
+          "shape": "dict(host, icon, label, method, params, type)",
+          "sample_keys": [
+            "host",
+            "icon",
+            "label",
+            "method",
+            "params",
+            "type"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_currency_full\",\"params\":{}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 4,
+          "shape": "dict(code, id, name)",
+          "sample_keys": [
+            "code",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 401,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"get_agreement_templates\",\"params\":{\"id\":\"a082888b-1f30-4a2d-99ba-5d162fc42e04\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error, id, jsonrpc)",
+          "sample_keys": [
+            "error",
+            "id",
+            "jsonrpc"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"company_ref\",\"params\":{\"op\":\"read\",\"ref\":\"bank_accounts\",\"filters\":{\"id\":\"3d857bda-75f4-478c-a475-f75d0ab39618\"},\"limit\":1}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(id, jsonrpc, result)",
+          "sample_keys": [
+            "id",
+            "jsonrpc",
+            "result"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 400,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"upd_value\",\"params\":{\"proc_id\":586401,\"field\":{\"id\":\"agreement_membership\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error, jsonrpc)",
+          "sample_keys": [
+            "error",
+            "jsonrpc"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 400,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"upd_value\",\"params\":{\"proc_id\":586401,\"field\":{\"id\":\"company_details\"}}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error, jsonrpc)",
+          "sample_keys": [
+            "error",
+            "jsonrpc"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/urpc",
+      "method": "POST",
+      "status": 400,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"copy_group\",\"params\":{\"proc_id\":586401,\"num\":1,\"marker\":\"comm_src_cp\",\"group\":\"general/comm_src/<comm_src.0>\"}}",
+      "row_sets": [
+        {
+          "row_path": "$",
+          "row_count": 1,
+          "shape": "dict(error, jsonrpc)",
+          "sample_keys": [
+            "error",
+            "jsonrpc"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://api.xt-xarid.uz/rpc",
+      "method": "POST",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "post_data": "{\"id\":1,\"jsonrpc\":\"2.0\",\"method\":\"ref_incoterms\",\"params\":{\"id\":14}}",
+      "row_sets": [
+        {
+          "row_path": "$.result",
+          "row_count": 1,
+          "shape": "dict(code, has_children, id, name)",
+          "sample_keys": [
+            "code",
+            "has_children",
+            "id",
+            "name"
+          ]
+        }
+      ]
+    }
+  ],
+  "requested_url": "https://xt-xarid.uz/procedure/master_agreement",
+  "final_url": "https://xt-xarid.uz/procedure/586401/core?tabid_tab=4&tabid_forms=1",
+  "title": "Давлат харидлари электрон тизими",
+  "network_entry_count": 31,
+  "request_failures": [
+    {
+      "url": "https://api.xt-xarid.uz/file/a51a4513-e407-4ec8-98fb-fe30b8241e00",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/0d2f64c7-41e8-41d8-bf94-d49215424bfc",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/6660dd6d-ad20-4d74-9d77-55775bfeef6e",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/3e69cee8-d854-4518-b23e-19eb468afdfc",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/625156d3-2685-4738-a9af-469ec148a05c",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/53f3b8c8-13b6-43b0-8218-367d6037e1fb",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/77068486-c5c0-4c09-9a63-225b50a8d1fd",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/fbf3e760-0eed-412d-b58d-88c6f8790004",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/005a22c6-7e4c-4c74-8d72-48b1718dc9f3",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/988382d4-1274-42ea-9a1a-569996a67235",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/1920c498-5bb0-4bb0-9a63-c5f110c7df79",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/988382d4-1274-42ea-9a1a-569996a67235?token=null",
+      "method": "GET",
+      "resource_type": "document",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/3e69cee8-d854-4518-b23e-19eb468afdfc?token=null",
+      "method": "GET",
+      "resource_type": "document",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/5b6de341-4115-4c0b-a8dc-7e1eacaf93b9",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/b749c69f-ffa5-4e76-aa56-a9fa8b03d27f",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/5b6de341-4115-4c0b-a8dc-7e1eacaf93b9?token=null",
+      "method": "GET",
+      "resource_type": "document",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/fd1df2f4-08f9-45d8-9a4c-23308aac26d9",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    },
+    {
+      "url": "https://api.xt-xarid.uz/file/45de2517-ae85-46b6-83b2-288eb91b3bfb",
+      "method": "GET",
+      "resource_type": "image",
+      "failure": "net::ERR_BLOCKED_BY_ORB"
+    }
+  ],
+  "page_errors": [],
+  "error": null
+}
