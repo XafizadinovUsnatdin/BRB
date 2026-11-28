@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RAG Chat</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; background: #0b1020; color: #e6e6e6; }
+      .wrap { max-width: 920px; margin: 0 auto; padding: 24px; }
+      .card { background: #121a33; border: 1px solid #22305a; border-radius: 14px; overflow: hidden; }
+      .head { padding: 14px 16px; border-bottom: 1px solid #22305a; display:flex; align-items:center; justify-content:space-between; }
+      .head b { font-size: 14px; letter-spacing: 0.2px; }
+      .chat { padding: 16px; height: 62vh; overflow: auto; }
+      .msg { padding: 10px 12px; border-radius: 12px; margin: 10px 0; line-height: 1.35; white-space: pre-wrap; }
+      .me { background: #1b2a57; border: 1px solid #2b3f7d; }
+      .ai { background: #142a20; border: 1px solid #1f4a36; }
+      .meta { opacity: 0.7; font-size: 12px; margin-top: 6px; }
+      form { display:flex; gap: 10px; padding: 14px; border-top: 1px solid #22305a; }
+      input { flex: 1; border-radius: 12px; border: 1px solid #2b3f7d; background: #0f1730; color: #e6e6e6; padding: 12px; }
+      button { border-radius: 12px; border: 1px solid #2b3f7d; background: #1b2a57; color: #e6e6e6; padding: 12px 16px; cursor:pointer; }
+      button:hover { background: #22346a; }
+      .small { font-size: 12px; opacity: 0.8; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <div class="head">
+          <b>RAG Chatbot</b>
+          <div class="small">FastAPI + pgvector</div>
+        </div>
+        <div id="chat" class="chat"></div>
+        <form id="form">
+          <input id="input" autocomplete="off" placeholder="Savolingizni yozing..." />
+          <button type="submit">Send</button>
+          <button id="clear" type="button">Clear</button>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      const chat = document.getElementById("chat");
+      const form = document.getElementById("form");
+      const input = document.getElementById("input");
+      const clearBtn = document.getElementById("clear");
+
+      function addMessage(text, cls) {
+        const el = document.createElement("div");
+        el.className = "msg " + cls;
+        el.textContent = text;
+        chat.appendChild(el);
+        chat.scrollTop = chat.scrollHeight;
+        return el;
+      }
+
+      async function sendMessage(message) {
+        addMessage(message, "me");
+        const aiEl = addMessage("", "ai");
+
+        const resp = await fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message }),
+        });
+
+        if (!resp.ok) {
+          aiEl.textContent = "Error: " + resp.status;
+          return;
+        }
+
+        const reader = resp.body.getReader();
+        const decoder = new TextDecoder();
+        let buffer = "";
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buffer += decoder.decode(value, { stream: true });
+
+          // SSE frames separated by blank line
+          const parts = buffer.split("\n\n");
+          buffer = parts.pop();
+
+          for (const frame of parts) {
+            const line = frame.split("\n").find(l => l.startsWith("data: "));
+            if (!line) continue;
+            const payload = JSON.parse(line.slice(6));
+            if (payload.token) aiEl.textContent += payload.token;
+            if (payload.done) {
+              const meta = document.createElement("div");
+              meta.className = "meta";
+              const sources = payload.sources || [];
+              meta.textContent = sources.length
+                ? ("Sources: " + sources.map(s => `${s.title} (${s.similarity}) ${s.url || ""}`.trim()).join(" | "))
+                : "Sources: none";
+              aiEl.appendChild(meta);
+              chat.scrollTop = chat.scrollHeight;
+            }
+          }
+        }
+      }
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const msg = input.value.trim();
+        if (!msg) return;
+        input.value = "";
+        sendMessage(msg);
+      });
+
+      clearBtn.addEventListener("click", async () => {
+        await fetch("/api/chat/clear", { method: "POST" });
+        chat.innerHTML = "";
+      });
+    </script>
+  </body>
+</html>

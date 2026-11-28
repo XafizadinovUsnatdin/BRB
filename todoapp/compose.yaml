@@ -1,0 +1,59 @@
+# Docker Compose: Postgres + FastAPI backend + frontend (nginx).
+#
+# Run:
+#   docker compose up --build
+# Stop:
+#   docker compose down        (DB saqlanib qoladi)
+#   docker compose down -v     (DB volume ham o'chadi)
+#
+# Muhim nuqta:
+# Backend DB connection string endi `DATABASE_URL` env var orqali beriladi.
+# Docker ichida backend `db` service nomi orqali ulanishi kerak (localhost emas).
+name: todoapp
+
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-usnat}
+      POSTGRES_DB: ${POSTGRES_DB:-fastapi_db}
+      PGDATA: /var/lib/postgresql/data
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d fastapi_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # `db` bu Compose ichidagi service name (Docker DNS orqali resolve bo'ladi).
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-usnat}@db:5432/${POSTGRES_DB:-fastapi_db}
+      SECRET_KEY: ${SECRET_KEY:-super-secret-key}
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: "utf-8"
+    ports:
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:3000:80"
+    depends_on:
+      backend:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

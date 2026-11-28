@@ -1,0 +1,25 @@
+from typing import List
+
+class DataProcessor:
+    def __init__(self, data: List[int]):
+        self.data = data
+
+    def process_data(self) -> List[int]:
+        # Example processing: return the squares of the data
+        return [x ** 2 for x in self.data]
+    
+
+def log_decorator(func):
+    def wrapper(*args, **kwargs):
+        print(f"Calling function: {func.__name__}")
+        result = func(*args, **kwargs)
+        print(f"Function {func.__name__} returned: {result}")
+        return result
+    return wrapper
+@log_decorator
+def run():
+    dp=DataProcessor([1,2,3])
+    result=dp.process_data()
+    return result
+
+run()

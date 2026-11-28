@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pgvector
+httpx
+beautifulsoup4
+lxml
+trafilatura
+python-dotenv
+jinja2
+starlette
+itsdangerous
+pydantic-settings
+numpy
